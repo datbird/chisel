@@ -12,7 +12,7 @@ You need Blender 4.2 or newer and Python 3.11 or newer.
 
 1. Install the server:
 
-       pip install https://github.com/datbird/chisel/releases/download/v0.3.0/chisel_mcp-0.3.0-py3-none-any.whl
+       pip install chisel-mcp
 
 2. Add it to your agent. For Claude Code:
 
@@ -60,7 +60,7 @@ Very large surfaces come out coarse, and the export names them. Only materials b
 
 Chisel rebuilds a real room as clean, editable boxes from a LiDAR scan, a phone video, or a package from the Chisel iPhone app (`ios/ChiselCapture`). It needs the solver:
 
-    pip install 'chisel-mcp[scan] @ https://github.com/datbird/chisel/releases/download/v0.3.0/chisel_mcp-0.3.0-py3-none-any.whl'    # also needs ffmpeg
+    pip install 'chisel-mcp[scan]'    # also needs ffmpeg
 
 See `docs/scan.md` for use and accuracy, and `docs/capture-format.md` for the file formats. A LiDAR scan is far better than video, which gives walls well and furniture only roughly. Trees, terrain, water, glass and crowds fit badly. A video with nothing of known size in it gives only relative sizes.
 
