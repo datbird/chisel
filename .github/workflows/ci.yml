@@ -102,3 +102,6 @@ jobs:
       - name: Run close-up details and concept art test
         run: |
           /tmp/blender/blender --background --factory-startup --python-exit-code 1 --python tests/test_details_blender.py
+      - name: Run baked material export test
+        run: |
+          /tmp/blender/blender --background --factory-startup --python-exit-code 1 --python tests/test_bake_blender.py
