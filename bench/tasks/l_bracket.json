@@ -1,0 +1,27 @@
+{
+  "id": "l_bracket",
+  "category": "boolean",
+  "prompt": "Create a single watertight manifold L-bracket mesh in Z-up meters. Union a horizontal bottom plate covering X in [-1, 1], Y in [-0.5, 0.5], Z in [-1, -0.6] with a vertical back wall covering X in [-1, -0.6], Y in [-0.5, 0.5], Z in [-1, 1]. Cut a Z-axis through-hole of radius 0.25 at (X=0.4, Y=0.0) through the bottom plate. Cut an X-axis through-hole of radius 0.25 at (Y=0.0, Z=0.4) through the back wall.",
+  "units": "meters",
+  "up_axis": "Z",
+  "expected_bbox": [
+    [-1.0, -0.5, -1.0],
+    [1.0, 0.5, 1.0]
+  ],
+  "volume_range": [1.15, 1.42],
+  "require_watertight": true,
+  "require_single_component": true,
+  "solid_probes": [
+    [-0.8, 0.0, -0.8],
+    [0.85, 0.0, -0.8],
+    [0.4, 0.38, -0.8],
+    [-0.8, 0.0, 0.85],
+    [-0.8, -0.38, 0.4]
+  ],
+  "void_probes": [
+    [0.4, 0.0, -0.8],
+    [-0.8, 0.0, 0.4],
+    [0.2, 0.0, 0.2],
+    [0.5, 0.0, 0.5]
+  ]
+}

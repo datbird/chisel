@@ -1,0 +1,104 @@
+name: Chisel CI
+
+on:
+  push:
+    branches: [main, v2]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: chisel-ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  unit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install package and test dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e . pytest tiktoken
+      - name: Run unit tests
+        run: pytest tests --ignore-glob="*_blender.py" --ignore-glob="*test_scan_*" -v
+
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Test the scan solver without pycolmap
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends ffmpeg
+          pip install -e . pytest pytest-xdist "numpy>=1.24" "pillow>=10.1"
+          pytest tests/test_scan_fit.py tests/test_scan_paths.py tests/test_scan_marks.py -n auto
+
+  blender:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        blender:
+          - version: "4.2.3"
+            major_minor: "4.2"
+          - version: "5.3.0"
+            major_minor: "5.3"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install mcp dependency for headless client test
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e .
+      - name: Install Blender runtime libraries
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends libgl1 libegl1 libxrender1 libxi6 libxkbcommon0 libsm6
+      - name: Install Blender ${{ matrix.blender.version }}
+        run: |
+          set -euo pipefail
+          URL="https://download.blender.org/release/Blender${{ matrix.blender.major_minor }}/blender-${{ matrix.blender.version }}-linux-x64.tar.xz"
+          curl -fsSL "$URL" -o /tmp/blender.tar.xz
+          mkdir -p /tmp/blender
+          tar -xf /tmp/blender.tar.xz -C /tmp/blender --strip-components=1
+          /tmp/blender/blender --version
+      - name: Run Phase 1 Blender integration test
+        run: |
+          /tmp/blender/blender --background --factory-startup --python-exit-code 1 --python tests/test_phase1_blender.py
+      - name: Run Phase 2 & 3 Blender integration test
+        run: |
+          /tmp/blender/blender --background --factory-startup --python-exit-code 1 --python tests/test_phase2_3_blender.py
+      - name: Run Phase 4 Blender integration test
+        run: |
+          /tmp/blender/blender --background --factory-startup --python-exit-code 1 --python tests/test_phase4_blender.py
+      - name: Run Chisel v2 Blender integration test
+        run: |
+          /tmp/blender/blender --background --factory-startup --python-exit-code 1 --python tests/test_v2_blender.py
+      - name: Run user-edit, evidence and merge test
+        run: |
+          /tmp/blender/blender --background --factory-startup --python-exit-code 1 --python tests/test_edits_blender.py
+      - name: Run real-place test
+        run: |
+          /tmp/blender/blender --background --factory-startup --python-exit-code 1 --python tests/test_place_blender.py
+      - name: Test the background Blender
+        run: |
+          pip install pytest
+          CHISEL_BLENDER_EXE=/tmp/blender/blender pytest tests/test_headless.py -v
+      - name: Check a clean install of the wheel
+        run: |
+          pip install build
+          python -m build --wheel --outdir /tmp/dist .
+          python -m venv /tmp/clean
+          /tmp/clean/bin/pip install /tmp/dist/*.whl
+          CHISEL_BLENDER_EXE=/tmp/blender/blender /tmp/clean/bin/python scripts/check_install.py /tmp/clean/bin/chisel-mcp
+      - name: Run close-up details and concept art test
+        run: |
+          /tmp/blender/blender --background --factory-startup --python-exit-code 1 --python tests/test_details_blender.py

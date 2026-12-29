@@ -1,0 +1,29 @@
+{
+  "id": "chess_pawn",
+  "category": "subdiv",
+  "prompt": "Create a single watertight manifold rotationally symmetric stylized chess pawn mesh in Z-up meters spanning Z in [0, 2.40]: base cylinder radius 0.65 over Z in [0, 0.20]; skirt frustum tapering radius 0.55 to 0.28 over Z in [0.20, 0.70]; waist tapering radius 0.28 to 0.20 over Z in [0.70, 1.40]; collar radius 0.36 over Z in [1.40, 1.55]; neck radius 0.20 over Z in [1.55, 1.70]; and spherical head radius 0.38 centered at (0, 0, 2.02).",
+  "units": "meters",
+  "up_axis": "Z",
+  "expected_bbox": [
+    [-0.65, -0.65, 0.0],
+    [0.65, 0.65, 2.4]
+  ],
+  "volume_range": [0.65, 1.25],
+  "require_watertight": true,
+  "require_single_component": true,
+  "solid_probes": [
+    [0.0, 0.0, 0.10],
+    [0.45, 0.0, 0.10],
+    [0.0, 0.0, 0.45],
+    [0.0, 0.0, 1.05],
+    [0.0, 0.0, 1.48],
+    [0.0, 0.0, 2.02]
+  ],
+  "void_probes": [
+    [0.55, 0.0, 0.45],
+    [0.45, 0.0, 1.05],
+    [0.45, 0.0, 1.48],
+    [0.45, 0.0, 1.62],
+    [0.50, 0.0, 2.02]
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "subdiv_mug",
+  "category": "subdiv",
+  "prompt": "Create a single watertight manifold smoothed mug mesh in Z-up meters. Build a hollow cylindrical cup with outer radius 0.6, inner radius 0.48, Z in [0, 1.4], and floor thickness 0.14 (interior cavity Z in [0.14, 1.4]). Attach a smooth C-shaped handle on the +X side spanning Z in [0.35, 1.05] and extending out to X=1.05 with tube radius about 0.08.",
+  "units": "meters",
+  "up_axis": "Z",
+  "expected_bbox": [
+    [-0.6, -0.6, 0.0],
+    [1.05, 0.6, 1.4]
+  ],
+  "volume_range": [0.45, 1.05],
+  "require_watertight": true,
+  "require_single_component": true,
+  "solid_probes": [
+    [0.0, 0.0, 0.07],
+    [-0.54, 0.0, 0.7],
+    [0.0, 0.54, 0.7],
+    [0.0, -0.54, 0.7],
+    [0.97, 0.0, 0.7]
+  ],
+  "void_probes": [
+    [0.0, 0.0, 0.7],
+    [0.0, 0.0, 1.2],
+    [0.74, 0.0, 0.7],
+    [-0.5, 0.5, 0.7]
+  ]
+}

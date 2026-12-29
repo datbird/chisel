@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+bench/runs/
+bench/vendor/
+*.blend1
+*.glb
+*.log
+.DS_Store
+dist/
+*.egg-info/

@@ -1,0 +1,18 @@
+schema_version = "1.0.0"
+id = "chisel"
+version = "0.3.0"
+name = "Chisel"
+tagline = "Lean pipe modeling language and MCP bridge for AI agents"
+maintainer = "datbird"
+type = "add-on"
+blender_version_min = "4.2.0"
+license = ["SPDX:GPL-3.0-or-later"]
+website = "https://github.com/datbird/chisel"
+tags = ["Modeling", "Mesh", "Import-Export"]
+
+[permissions]
+network = "Loopback MCP bridge on 127.0.0.1"
+files = "Write preview captures and exported meshes"
+
+[build]
+paths_exclude_pattern = ["__pycache__/", "*.pyc"]

@@ -1,0 +1,27 @@
+{
+  "id": "beveled_enclosure",
+  "category": "assembly",
+  "prompt": "Create a single watertight manifold open-top beveled enclosure mesh in Z-up meters. Start with a box covering X in [-1.2, 1.2], Y in [-0.8, 0.8], Z in [0, 1.0]. Bevel the 4 vertical outer corner edges with width 0.15 and 3 segments. Hollow out the interior from the top opening leaving wall and floor thickness 0.15 (cavity spanning Z in [0.15, 1.0]).",
+  "units": "meters",
+  "up_axis": "Z",
+  "expected_bbox": [
+    [-1.2, -0.8, 0.0],
+    [1.2, 0.8, 1.0]
+  ],
+  "volume_range": [0.85, 1.65],
+  "require_watertight": true,
+  "require_single_component": true,
+  "solid_probes": [
+    [0.0, 0.0, 0.075],
+    [1.125, 0.0, 0.5],
+    [-1.125, 0.0, 0.5],
+    [0.0, 0.725, 0.5],
+    [0.0, -0.725, 0.5]
+  ],
+  "void_probes": [
+    [0.0, 0.0, 0.5],
+    [0.5, 0.3, 0.8],
+    [1.19, 0.79, 0.5],
+    [-1.19, -0.79, 0.5]
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "slotted_block",
+  "category": "boolean",
+  "prompt": "Create a single watertight manifold slotted block mesh in Z-up meters. Start with a box of size 3.0 x 2.0 x 1.2 centered at the origin (X in [-1.5, 1.5], Y in [-1, 1], Z in [-0.6, 0.6]). Cut a top channel slot along the full X length covering Y in [-0.5, 0.5] and Z in [0.1, 0.6]. Cut a Y-axis through-hole of radius 0.25 centered at X=0, Z=-0.2.",
+  "units": "meters",
+  "up_axis": "Z",
+  "expected_bbox": [
+    [-1.5, -1.0, -0.6],
+    [1.5, 1.0, 0.6]
+  ],
+  "volume_range": [4.80, 5.80],
+  "require_watertight": true,
+  "require_single_component": true,
+  "solid_probes": [
+    [0.0, -0.75, 0.35],
+    [0.0, 0.75, 0.35],
+    [1.0, 0.0, -0.2],
+    [-1.0, 0.0, -0.2],
+    [0.0, 0.0, -0.52]
+  ],
+  "void_probes": [
+    [0.0, 0.0, 0.35],
+    [1.2, 0.0, 0.35],
+    [-1.2, 0.0, 0.35],
+    [0.0, 0.0, -0.2],
+    [0.0, 0.7, -0.2]
+  ]
+}

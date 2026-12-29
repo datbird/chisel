@@ -1,0 +1,28 @@
+{
+  "id": "pipe_tee",
+  "category": "boolean",
+  "prompt": "Create a single watertight manifold pipe tee mesh in Z-up meters. Build a horizontal main pipe along X in [-2, 2] centered at Y=0, Z=0 with outer radius 0.6 and inner radius 0.4. Join a vertical branch pipe along +Z in [0, 2] centered at X=0, Y=0 with outer radius 0.5 and inner radius 0.32. All three ends must be open and connected internally as one continuous hollow passage.",
+  "units": "meters",
+  "up_axis": "Z",
+  "expected_bbox": [
+    [-2.0, -0.6, -0.6],
+    [2.0, 0.6, 2.0]
+  ],
+  "volume_range": [2.60, 3.80],
+  "require_watertight": true,
+  "require_single_component": true,
+  "solid_probes": [
+    [-1.5, 0.5, 0.0],
+    [1.5, 0.0, -0.5],
+    [0.0, 0.41, 1.5],
+    [0.41, 0.0, 1.5]
+  ],
+  "void_probes": [
+    [0.0, 0.0, 0.0],
+    [-1.5, 0.0, 0.0],
+    [1.5, 0.0, 0.0],
+    [0.0, 0.0, 1.5],
+    [1.2, 0.0, 1.2],
+    [-1.2, 0.0, 1.2]
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "arched_bridge",
+  "category": "subdiv",
+  "prompt": "Create a single watertight manifold arched bridge mesh in Z-up meters. Start with a block covering X in [-2, 2], Y in [-0.6, 0.6], Z in [0, 1.6]. Cut a semicircular arch tunnel through the full Y depth centered at X=0, Z=0 with radius 1.1. Bevel the 4 top outer perimeter edges at Z=1.6 with width 0.1 and 2 segments.",
+  "units": "meters",
+  "up_axis": "Z",
+  "expected_bbox": [
+    [-2.0, -0.6, 0.0],
+    [2.0, 0.6, 1.6]
+  ],
+  "volume_range": [4.80, 5.85],
+  "require_watertight": true,
+  "require_single_component": true,
+  "solid_probes": [
+    [-1.55, 0.0, 0.5],
+    [1.55, 0.0, 0.5],
+    [0.0, 0.0, 1.35],
+    [-1.5, 0.0, 1.35],
+    [1.5, 0.0, 1.35]
+  ],
+  "void_probes": [
+    [0.0, 0.0, 0.5],
+    [0.5, 0.3, 0.5],
+    [-0.5, -0.3, 0.5],
+    [1.99, 0.0, 1.59]
+  ]
+}

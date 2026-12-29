@@ -1,0 +1,4238 @@
+{
+  "schema_version": 1,
+  "run_tag": "phase0_baseline_20261202",
+  "started_at": "2026-12-02T22:18:48-06:00",
+  "updated_at": "2026-12-03T01:42:57-06:00",
+  "machine": "Windows 11 PC (Blender 5.3.0, local 127.0.0.1 loopback)",
+  "config": {
+    "baselines": [
+      "frugal",
+      "blender-lab"
+    ],
+    "models": [
+      "sonnet",
+      "flash"
+    ],
+    "tasks": [
+      "flange_plate",
+      "l_bracket",
+      "pipe_tee",
+      "slotted_block",
+      "stepped_shaft",
+      "table_frame",
+      "beveled_enclosure",
+      "hex_nut",
+      "subdiv_mug",
+      "pedestal_bowl",
+      "arched_bridge",
+      "chess_pawn"
+    ],
+    "max_attempts": 3,
+    "timeout_s": 360
+  },
+  "results": {
+    "frugal": {
+      "sonnet": {
+        "flange_plate": {
+          "task_id": "flange_plate",
+          "category": "boolean",
+          "passed": true,
+          "passed_attempt": 1,
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "SUCCESS",
+              "error": null,
+              "passed": true,
+              "input_tokens": 6,
+              "output_tokens": 1540,
+              "cache_read_tokens": 15340,
+              "cache_creation_tokens": 6778,
+              "thinking_tokens": 230,
+              "non_cached_tokens": 8324,
+              "total_tokens": 23664,
+              "num_turns": 4,
+              "duration_s": 12.516,
+              "cost_usd": 0.044058,
+              "verify": {
+                "task_id": "flange_plate",
+                "passed": true,
+                "mesh_count": 1,
+                "verts": 1302,
+                "faces": 652,
+                "nan_verts": 0,
+                "non_manifold_edges": 0,
+                "boundary_edges": 0,
+                "non_manifold_verts": 0,
+                "watertight": true,
+                "components": 1,
+                "bbox_min": [
+                  -2.0,
+                  -1.0,
+                  -0.2
+                ],
+                "bbox_max": [
+                  2.0,
+                  1.0,
+                  0.2
+                ],
+                "bbox_err": 0.0,
+                "bbox_tol": 0.1347,
+                "volume": 2.571934,
+                "volume_range": [
+                  2.3,
+                  2.85
+                ],
+                "solid_probes_passed": 5,
+                "solid_probes_failed": 0,
+                "void_probes_passed": 5,
+                "void_probes_failed": 0,
+                "failed_probe_details": [],
+                "input": "C:\\chisel\\bench\\runs\\baseline_sonnet_20261202_221848\\frugal__sonnet__flange_plate__a1\\out.blend"
+              }
+            }
+          ]
+        },
+        "l_bracket": {
+          "task_id": "l_bracket",
+          "category": "boolean",
+          "passed": true,
+          "passed_attempt": 1,
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "SUCCESS",
+              "error": null,
+              "passed": true,
+              "input_tokens": 6,
+              "output_tokens": 1657,
+              "cache_read_tokens": 15314,
+              "cache_creation_tokens": 6924,
+              "thinking_tokens": 239,
+              "non_cached_tokens": 8587,
+              "total_tokens": 23901,
+              "num_turns": 4,
+              "duration_s": 11.438,
+              "cost_usd": 0.0458094,
+              "verify": {
+                "task_id": "l_bracket",
+                "passed": true,
+                "mesh_count": 1,
+                "verts": 524,
+                "faces": 268,
+                "nan_verts": 0,
+                "non_manifold_edges": 0,
+                "boundary_edges": 0,
+                "non_manifold_verts": 0,
+                "watertight": true,
+                "components": 1,
+                "bbox_min": [
+                  -1.0,
+                  -0.5,
+                  -1.0
+                ],
+                "bbox_max": [
+                  1.0,
+                  0.5,
+                  1.0
+                ],
+                "bbox_err": 0.0,
+                "bbox_tol": 0.09,
+                "volume": 1.282983,
+                "volume_range": [
+                  1.15,
+                  1.42
+                ],
+                "solid_probes_passed": 5,
+                "solid_probes_failed": 0,
+                "void_probes_passed": 4,
+                "void_probes_failed": 0,
+                "failed_probe_details": [],
+                "input": "C:\\chisel\\bench\\runs\\baseline_sonnet_20261202_221848\\frugal__sonnet__l_bracket__a1\\out.blend"
+              }
+            }
+          ]
+        },
+        "pipe_tee": {
+          "task_id": "pipe_tee",
+          "category": "boolean",
+          "passed": true,
+          "passed_attempt": 1,
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "SUCCESS",
+              "error": null,
+              "passed": true,
+              "input_tokens": 6,
+              "output_tokens": 2028,
+              "cache_read_tokens": 15598,
+              "cache_creation_tokens": 7191,
+              "thinking_tokens": 485,
+              "non_cached_tokens": 9225,
+              "total_tokens": 24823,
+              "num_turns": 4,
+              "duration_s": 14.241,
+              "cost_usd": 0.0506158,
+              "verify": {
+                "task_id": "pipe_tee",
+                "passed": true,
+                "mesh_count": 1,
+                "verts": 1176,
+                "faces": 594,
+                "nan_verts": 0,
+                "non_manifold_edges": 0,
+                "boundary_edges": 0,
+                "non_manifold_verts": 0,
+                "watertight": true,
+                "components": 1,
+                "bbox_min": [
+                  -2.0,
+                  -0.6,
+                  -0.6
+                ],
+                "bbox_max": [
+                  2.0,
+                  0.6,
+                  2.0
+                ],
+                "bbox_err": 0.0,
+                "bbox_tol": 0.14758,
+                "volume": 3.131175,
+                "volume_range": [
+                  2.6,
+                  3.8
+                ],
+                "solid_probes_passed": 4,
+                "solid_probes_failed": 0,
+                "void_probes_passed": 6,
+                "void_probes_failed": 0,
+                "failed_probe_details": [],
+                "input": "C:\\chisel\\bench\\runs\\baseline_sonnet_20261202_221848\\frugal__sonnet__pipe_tee__a1\\out.blend"
+              }
+            }
+          ]
+        },
+        "slotted_block": {
+          "task_id": "slotted_block",
+          "category": "boolean",
+          "passed": true,
+          "passed_attempt": 1,
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "SUCCESS",
+              "error": null,
+              "passed": true,
+              "input_tokens": 6,
+              "output_tokens": 1722,
+              "cache_read_tokens": 15250,
+              "cache_creation_tokens": 6944,
+              "thinking_tokens": 198,
+              "non_cached_tokens": 8672,
+              "total_tokens": 23922,
+              "num_turns": 4,
+              "duration_s": 11.602,
+              "cost_usd": 0.046533,
+              "verify": {
+                "task_id": "slotted_block",
+                "passed": true,
+                "mesh_count": 1,
+                "verts": 208,
+                "faces": 108,
+                "nan_verts": 0,
+                "non_manifold_edges": 0,
+                "boundary_edges": 0,
+                "non_manifold_verts": 0,
+                "watertight": true,
+                "components": 1,
+                "bbox_min": [
+                  -1.5,
+                  -1.0,
+                  -0.6
+                ],
+                "bbox_max": [
+                  1.5,
+                  1.0,
+                  0.6
+                ],
+                "bbox_err": 0.0,
+                "bbox_tol": 0.114,
+                "volume": 5.307581,
+                "volume_range": [
+                  4.8,
+                  5.8
+                ],
+                "solid_probes_passed": 5,
+                "solid_probes_failed": 0,
+                "void_probes_passed": 5,
+                "void_probes_failed": 0,
+                "failed_probe_details": [],
+                "input": "C:\\chisel\\bench\\runs\\baseline_sonnet_20261202_221848\\frugal__sonnet__slotted_block__a1\\out.blend"
+              }
+            }
+          ]
+        },
+        "stepped_shaft": {
+          "task_id": "stepped_shaft",
+          "category": "assembly",
+          "passed": true,
+          "passed_attempt": 1,
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "SUCCESS",
+              "error": null,
+              "passed": true,
+              "input_tokens": 6,
+              "output_tokens": 1201,
+              "cache_read_tokens": 15334,
+              "cache_creation_tokens": 6337,
+              "thinking_tokens": 210,
+              "non_cached_tokens": 7544,
+              "total_tokens": 22878,
+              "num_turns": 3,
+              "duration_s": 9.031,
+              "cost_usd": 0.0389034,
+              "verify": {
+                "task_id": "stepped_shaft",
+                "passed": true,
+                "mesh_count": 1,
+                "verts": 1280,
+                "faces": 1154,
+                "nan_verts": 0,
+                "non_manifold_edges": 0,
+                "boundary_edges": 0,
+                "non_manifold_verts": 0,
+                "watertight": true,
+                "components": 1,
+                "bbox_min": [
+                  -0.9,
+                  -0.9,
+                  0.0
+                ],
+                "bbox_max": [
+                  0.9,
+                  0.9,
+                  3.6
+                ],
+                "bbox_err": 0.0,
+                "bbox_tol": 0.132272,
+                "volume": 3.60039,
+                "volume_range": [
+                  3.2,
+                  4.0
+                ],
+                "solid_probes_passed": 5,
+                "solid_probes_failed": 0,
+                "void_probes_passed": 4,
+                "void_probes_failed": 0,
+                "failed_probe_details": [],
+                "input": "C:\\chisel\\bench\\runs\\baseline_sonnet_20261202_221848\\frugal__sonnet__stepped_shaft__a1\\out.blend"
+              }
+            }
+          ]
+        },
+        "table_frame": {
+          "task_id": "table_frame",
+          "category": "assembly",
+          "passed": true,
+          "passed_attempt": 1,
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "SUCCESS",
+              "error": null,
+              "passed": true,
+              "input_tokens": 6,
+              "output_tokens": 1555,
+              "cache_read_tokens": 15160,
+              "cache_creation_tokens": 6790,
+              "thinking_tokens": 179,
+              "non_cached_tokens": 8351,
+              "total_tokens": 23511,
+              "num_turns": 3,
+              "duration_s": 10.803,
+              "cost_usd": 0.044238,
+              "verify": {
+                "task_id": "table_frame",
+                "passed": true,
+                "mesh_count": 1,
+                "verts": 88,
+                "faces": 86,
+                "nan_verts": 0,
+                "non_manifold_edges": 0,
+                "boundary_edges": 0,
+                "non_manifold_verts": 0,
+                "watertight": true,
+                "components": 1,
+                "bbox_min": [
+                  -1.2,
+                  -0.7,
+                  0.0
+                ],
+                "bbox_max": [
+                  1.2,
+                  0.7,
+                  1.0
+                ],
+                "bbox_err": 0.0,
+                "bbox_tol": 0.088589,
+                "volume": 0.453888,
+                "volume_range": [
+                  0.4,
+                  0.52
+                ],
+                "solid_probes_passed": 5,
+                "solid_probes_failed": 0,
+                "void_probes_passed": 4,
+                "void_probes_failed": 0,
+                "failed_probe_details": [],
+                "input": "C:\\chisel\\bench\\runs\\baseline_sonnet_20261202_221848\\frugal__sonnet__table_frame__a1\\out.blend"
+              }
+            }
+          ]
+        },
+        "beveled_enclosure": {
+          "task_id": "beveled_enclosure",
+          "category": "assembly",
+          "passed": true,
+          "passed_attempt": 1,
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "SUCCESS",
+              "error": null,
+              "passed": true,
+              "input_tokens": 6,
+              "output_tokens": 2172,
+              "cache_read_tokens": 15277,
+              "cache_creation_tokens": 7200,
+              "thinking_tokens": 905,
+              "non_cached_tokens": 9378,
+              "total_tokens": 24655,
+              "num_turns": 3,
+              "duration_s": 16.323,
+              "cost_usd": 0.0520597,
+              "verify": {
+                "task_id": "beveled_enclosure",
+                "passed": true,
+                "mesh_count": 1,
+                "verts": 40,
+                "faces": 38,
+                "nan_verts": 0,
+                "non_manifold_edges": 0,
+                "boundary_edges": 0,
+                "non_manifold_verts": 0,
+                "watertight": true,
+                "components": 1,
+                "bbox_min": [
+                  -1.2,
+                  -0.8,
+                  0.0
+                ],
+                "bbox_max": [
+                  1.2,
+                  0.8,
+                  1.0
+                ],
+                "bbox_err": 0.0,
+                "bbox_tol": 0.091586,
+                "volume": 1.497,
+                "volume_range": [
+                  0.85,
+                  1.65
+                ],
+                "solid_probes_passed": 5,
+                "solid_probes_failed": 0,
+                "void_probes_passed": 4,
+                "void_probes_failed": 0,
+                "failed_probe_details": [],
+                "input": "C:\\chisel\\bench\\runs\\baseline_sonnet_20261202_221848\\frugal__sonnet__beveled_enclosure__a1\\out.blend"
+              }
+            }
+          ]
+        },
+        "hex_nut": {
+          "task_id": "hex_nut",
+          "category": "assembly",
+          "passed": true,
+          "passed_attempt": 1,
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "SUCCESS",
+              "error": null,
+              "passed": true,
+              "input_tokens": 6,
+              "output_tokens": 2001,
+              "cache_read_tokens": 15260,
+              "cache_creation_tokens": 7137,
+              "thinking_tokens": 310,
+              "non_cached_tokens": 9144,
+              "total_tokens": 24404,
+              "num_turns": 4,
+              "duration_s": 13.846,
+              "cost_usd": 0.050095999999999995,
+              "verify": {
+                "task_id": "hex_nut",
+                "passed": true,
+                "mesh_count": 1,
+                "verts": 216,
+                "faces": 118,
+                "nan_verts": 0,
+                "non_manifold_edges": 0,
+                "boundary_edges": 0,
+                "non_manifold_verts": 0,
+                "watertight": true,
+                "components": 1,
+                "bbox_min": [
+                  -1.0,
+                  -0.866025,
+                  -0.4
+                ],
+                "bbox_max": [
+                  1.0,
+                  0.866025,
+                  0.4
+                ],
+                "bbox_err": 2.5e-05,
+                "bbox_tol": 0.082921,
+                "volume": 1.3929,
+                "volume_range": [
+                  1.15,
+                  1.65
+                ],
+                "solid_probes_passed": 4,
+                "solid_probes_failed": 0,
+                "void_probes_passed": 4,
+                "void_probes_failed": 0,
+                "failed_probe_details": [],
+                "input": "C:\\chisel\\bench\\runs\\baseline_sonnet_20261202_221848\\frugal__sonnet__hex_nut__a1\\out.blend"
+              }
+            }
+          ]
+        },
+        "subdiv_mug": {
+          "task_id": "subdiv_mug",
+          "category": "subdiv",
+          "passed": true,
+          "passed_attempt": 1,
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "SUCCESS",
+              "error": null,
+              "passed": true,
+              "input_tokens": 14,
+              "output_tokens": 4795,
+              "cache_read_tokens": 59114,
+              "cache_creation_tokens": 11720,
+              "thinking_tokens": 1357,
+              "non_cached_tokens": 16529,
+              "total_tokens": 75643,
+              "num_turns": 9,
+              "duration_s": 45.468,
+              "cost_usd": 0.10076940000000001,
+              "verify": {
+                "task_id": "subdiv_mug",
+                "passed": true,
+                "mesh_count": 1,
+                "verts": 7400,
+                "faces": 7606,
+                "nan_verts": 0,
+                "non_manifold_edges": 0,
+                "boundary_edges": 0,
+                "non_manifold_verts": 0,
+                "watertight": true,
+                "components": 1,
+                "bbox_min": [
+                  -0.6,
+                  -0.6,
+                  0.0
+                ],
+                "bbox_max": [
+                  1.05,
+                  0.6,
+                  1.4
+                ],
+                "bbox_err": 0.0,
+                "bbox_tol": 0.08,
+                "volume": 0.690536,
+                "volume_range": [
+                  0.45,
+                  1.05
+                ],
+                "solid_probes_passed": 5,
+                "solid_probes_failed": 0,
+                "void_probes_passed": 4,
+                "void_probes_failed": 0,
+                "failed_probe_details": [],
+                "input": "C:\\chisel\\bench\\runs\\baseline_sonnet_20261202_221848\\frugal__sonnet__subdiv_mug__a1\\out.blend"
+              }
+            }
+          ]
+        },
+        "pedestal_bowl": {
+          "task_id": "pedestal_bowl",
+          "category": "subdiv",
+          "passed": true,
+          "passed_attempt": 1,
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "SUCCESS",
+              "error": null,
+              "passed": true,
+              "input_tokens": 10,
+              "output_tokens": 4384,
+              "cache_read_tokens": 37112,
+              "cache_creation_tokens": 10355,
+              "thinking_tokens": 1209,
+              "non_cached_tokens": 14749,
+              "total_tokens": 51861,
+              "num_turns": 7,
+              "duration_s": 33.621,
+              "cost_usd": 0.08899120000000002,
+              "verify": {
+                "task_id": "pedestal_bowl",
+                "passed": true,
+                "mesh_count": 1,
+                "verts": 17794,
+                "faces": 17920,
+                "nan_verts": 0,
+                "non_manifold_edges": 0,
+                "boundary_edges": 0,
+                "non_manifold_verts": 0,
+                "watertight": true,
+                "components": 1,
+                "bbox_min": [
+                  -1.0,
+                  -1.0,
+                  0.0
+                ],
+                "bbox_max": [
+                  1.0,
+                  1.0,
+                  1.3
+                ],
+                "bbox_err": 0.0,
+                "bbox_tol": 0.093386,
+                "volume": 0.651883,
+                "volume_range": [
+                  0.45,
+                  1.35
+                ],
+                "solid_probes_passed": 4,
+                "solid_probes_failed": 0,
+                "void_probes_passed": 4,
+                "void_probes_failed": 0,
+                "failed_probe_details": [],
+                "input": "C:\\chisel\\bench\\runs\\baseline_sonnet_20261202_221848\\frugal__sonnet__pedestal_bowl__a1\\out.blend"
+              }
+            }
+          ]
+        },
+        "arched_bridge": {
+          "task_id": "arched_bridge",
+          "category": "subdiv",
+          "passed": true,
+          "passed_attempt": 1,
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "SUCCESS",
+              "error": null,
+              "passed": true,
+              "input_tokens": 6,
+              "output_tokens": 1745,
+              "cache_read_tokens": 15279,
+              "cache_creation_tokens": 6869,
+              "thinking_tokens": 418,
+              "non_cached_tokens": 8620,
+              "total_tokens": 23899,
+              "num_turns": 4,
+              "duration_s": 12.587,
+              "cost_usd": 0.046465900000000004,
+              "verify": {
+                "task_id": "arched_bridge",
+                "passed": true,
+                "mesh_count": 1,
+                "verts": 146,
+                "faces": 79,
+                "nan_verts": 0,
+                "non_manifold_edges": 0,
+                "boundary_edges": 0,
+                "non_manifold_verts": 0,
+                "watertight": true,
+                "components": 1,
+                "bbox_min": [
+                  -2.0,
+                  -0.6,
+                  0.0
+                ],
+                "bbox_max": [
+                  2.0,
+                  0.6,
+                  1.6
+                ],
+                "bbox_err": 0.0,
+                "bbox_tol": 0.134164,
+                "volume": 5.370278,
+                "volume_range": [
+                  4.8,
+                  5.85
+                ],
+                "solid_probes_passed": 5,
+                "solid_probes_failed": 0,
+                "void_probes_passed": 4,
+                "void_probes_failed": 0,
+                "failed_probe_details": [],
+                "input": "C:\\chisel\\bench\\runs\\baseline_sonnet_20261202_221848\\frugal__sonnet__arched_bridge__a1\\out.blend"
+              }
+            }
+          ]
+        },
+        "chess_pawn": {
+          "task_id": "chess_pawn",
+          "category": "subdiv",
+          "passed": true,
+          "passed_attempt": 1,
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "SUCCESS",
+              "error": null,
+              "passed": true,
+              "input_tokens": 6,
+              "output_tokens": 1898,
+              "cache_read_tokens": 15650,
+              "cache_creation_tokens": 7088,
+              "thinking_tokens": 388,
+              "non_cached_tokens": 8992,
+              "total_tokens": 24642,
+              "num_turns": 4,
+              "duration_s": 13.252,
+              "cost_usd": 0.048909,
+              "verify": {
+                "task_id": "chess_pawn",
+                "passed": true,
+                "mesh_count": 1,
+                "verts": 7170,
+                "faces": 7296,
+                "nan_verts": 0,
+                "non_manifold_edges": 0,
+                "boundary_edges": 0,
+                "non_manifold_verts": 0,
+                "watertight": true,
+                "components": 1,
+                "bbox_min": [
+                  -0.65,
+                  -0.65,
+                  0.0
+                ],
+                "bbox_max": [
+                  0.65,
+                  0.65,
+                  2.4
+                ],
+                "bbox_err": 0.0,
+                "bbox_tol": 0.090697,
+                "volume": 0.97854,
+                "volume_range": [
+                  0.65,
+                  1.25
+                ],
+                "solid_probes_passed": 6,
+                "solid_probes_failed": 0,
+                "void_probes_passed": 5,
+                "void_probes_failed": 0,
+                "failed_probe_details": [],
+                "input": "C:\\chisel\\bench\\runs\\baseline_sonnet_20261202_221848\\frugal__sonnet__chess_pawn__a1\\out.blend"
+              }
+            }
+          ]
+        }
+      },
+      "flash": {
+        "flange_plate": {
+          "task_id": "flange_plate",
+          "category": "boolean",
+          "passed": true,
+          "passed_attempt": 1,
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "SUCCESS",
+              "error": null,
+              "passed": true,
+              "input_tokens": 47099,
+              "output_tokens": 12381,
+              "cache_read_tokens": 205251,
+              "cache_creation_tokens": 0,
+              "thinking_tokens": 6672,
+              "non_cached_tokens": 59480,
+              "total_tokens": 264731,
+              "num_turns": 1,
+              "duration_s": 261.722,
+              "cost_usd": null,
+              "verify": {
+                "task_id": "flange_plate",
+                "passed": true,
+                "mesh_count": 1,
+                "verts": 648,
+                "faces": 988,
+                "nan_verts": 0,
+                "non_manifold_edges": 0,
+                "boundary_edges": 0,
+                "non_manifold_verts": 0,
+                "watertight": true,
+                "components": 1,
+                "bbox_min": [
+                  -2.0,
+                  -1.0,
+                  -0.2
+                ],
+                "bbox_max": [
+                  2.0,
+                  1.0,
+                  0.2
+                ],
+                "bbox_err": 0.0,
+                "bbox_tol": 0.1347,
+                "volume": 2.57269,
+                "volume_range": [
+                  2.3,
+                  2.85
+                ],
+                "solid_probes_passed": 5,
+                "solid_probes_failed": 0,
+                "void_probes_passed": 5,
+                "void_probes_failed": 0,
+                "failed_probe_details": [],
+                "input": "C:\\chisel\\bench\\runs\\baseline_flash_20261202_221854\\frugal__flash__flange_plate__a1\\out.blend"
+              }
+            }
+          ]
+        },
+        "l_bracket": {
+          "task_id": "l_bracket",
+          "category": "boolean",
+          "passed": true,
+          "passed_attempt": 1,
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "SUCCESS",
+              "error": null,
+              "passed": true,
+              "input_tokens": 63277,
+              "output_tokens": 18307,
+              "cache_read_tokens": 371862,
+              "cache_creation_tokens": 0,
+              "thinking_tokens": 11673,
+              "non_cached_tokens": 81584,
+              "total_tokens": 453446,
+              "num_turns": 1,
+              "duration_s": 332.147,
+              "cost_usd": null,
+              "verify": {
+                "task_id": "l_bracket",
+                "passed": true,
+                "mesh_count": 1,
+                "verts": 527,
+                "faces": 1058,
+                "nan_verts": 0,
+                "non_manifold_edges": 0,
+                "boundary_edges": 0,
+                "non_manifold_verts": 0,
+                "watertight": true,
+                "components": 1,
+                "bbox_min": [
+                  -1.0,
+                  -0.5,
+                  -1.0
+                ],
+                "bbox_max": [
+                  1.0,
+                  0.5,
+                  1.0
+                ],
+                "bbox_err": 0.0,
+                "bbox_tol": 0.09,
+                "volume": 1.282983,
+                "volume_range": [
+                  1.15,
+                  1.42
+                ],
+                "solid_probes_passed": 5,
+                "solid_probes_failed": 0,
+                "void_probes_passed": 4,
+                "void_probes_failed": 0,
+                "failed_probe_details": [],
+                "input": "C:\\chisel\\bench\\runs\\baseline_flash_20261202_221854\\frugal__flash__l_bracket__a1\\out.blend"
+              }
+            }
+          ]
+        },
+        "pipe_tee": {
+          "task_id": "pipe_tee",
+          "category": "boolean",
+          "passed": true,
+          "passed_attempt": 2,
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "error",
+              "error": "rc=3: [agy] print timeout after 6m0s with turn in progress; returning partial output\nerror: print timeout after 6m0s with the turn still in progress; the response is partial\nAGY_ERROR: {\"short_error\":\"print timeout after 6m0s with the turn still in progress; the response is partial\",\"status\":\"DEADLINE_EXCEEDED\",\"retryable\":false,\"reason\":\"print_timeout\"}",
+              "passed": false,
+              "input_tokens": 30021,
+              "output_tokens": 7458,
+              "cache_read_tokens": 68077,
+              "cache_creation_tokens": 0,
+              "thinking_tokens": 7009,
+              "non_cached_tokens": 37479,
+              "total_tokens": 105556,
+              "num_turns": 1,
+              "duration_s": 149.243,
+              "cost_usd": null,
+              "verify": {
+                "task_id": "pipe_tee",
+                "passed": false,
+                "mesh_count": 0,
+                "verts": 0,
+                "faces": 0,
+                "nan_verts": 0,
+                "non_manifold_edges": 0,
+                "boundary_edges": 0,
+                "non_manifold_verts": 0,
+                "watertight": false,
+                "components": 0,
+                "bbox_min": null,
+                "bbox_max": null,
+                "bbox_err": null,
+                "bbox_tol": 0.14758,
+                "volume": 0.0,
+                "volume_range": [
+                  2.6,
+                  3.8
+                ],
+                "solid_probes_passed": 0,
+                "solid_probes_failed": 4,
+                "void_probes_passed": 6,
+                "void_probes_failed": 0,
+                "failed_probe_details": [
+                  {
+                    "kind": "solid",
+                    "point": [
+                      -1.5,
+                      0.5,
+                      0.0
+                    ],
+                    "inside_votes": 0
+                  },
+                  {
+                    "kind": "solid",
+                    "point": [
+                      1.5,
+                      0.0,
+                      -0.5
+                    ],
+                    "inside_votes": 0
+                  },
+                  {
+                    "kind": "solid",
+                    "point": [
+                      0.0,
+                      0.41,
+                      1.5
+                    ],
+                    "inside_votes": 0
+                  },
+                  {
+                    "kind": "solid",
+                    "point": [
+                      0.41,
+                      0.0,
+                      1.5
+                    ],
+                    "inside_votes": 0
+                  }
+                ],
+                "input": "C:\\chisel\\bench\\runs\\baseline_flash_20261202_221854\\frugal__flash__pipe_tee__a1\\out.blend"
+              }
+            },
+            {
+              "attempt": 2,
+              "status": "error",
+              "error": "rc=3: [agy] print timeout after 6m0s with turn in progress; returning partial output\nerror: print timeout after 6m0s with the turn still in progress; the response is partial\nAGY_ERROR: {\"short_error\":\"print timeout after 6m0s with the turn still in progress; the response is partial\",\"status\":\"DEADLINE_EXCEEDED\",\"retryable\":false,\"reason\":\"print_timeout\"}",
+              "passed": true,
+              "input_tokens": 26973,
+              "output_tokens": 19885,
+              "cache_read_tokens": 139448,
+              "cache_creation_tokens": 0,
+              "thinking_tokens": 16036,
+              "non_cached_tokens": 46858,
+              "total_tokens": 186306,
+              "num_turns": 1,
+              "duration_s": 316.651,
+              "cost_usd": null,
+              "verify": {
+                "task_id": "pipe_tee",
+                "passed": true,
+                "mesh_count": 1,
+                "verts": 1544,
+                "faces": 972,
+                "nan_verts": 0,
+                "non_manifold_edges": 0,
+                "boundary_edges": 0,
+                "non_manifold_verts": 0,
+                "watertight": true,
+                "components": 1,
+                "bbox_min": [
+                  -2.0,
+                  -0.6,
+                  -0.6
+                ],
+                "bbox_max": [
+                  2.0,
+                  0.6,
+                  2.0
+                ],
+                "bbox_err": 0.0,
+                "bbox_tol": 0.14758,
+                "volume": 3.131175,
+                "volume_range": [
+                  2.6,
+                  3.8
+                ],
+                "solid_probes_passed": 4,
+                "solid_probes_failed": 0,
+                "void_probes_passed": 6,
+                "void_probes_failed": 0,
+                "failed_probe_details": [],
+                "input": "C:\\chisel\\bench\\runs\\baseline_flash_20261202_221854\\frugal__flash__pipe_tee__a2\\out.blend"
+              }
+            }
+          ]
+        },
+        "slotted_block": {
+          "task_id": "slotted_block",
+          "category": "boolean",
+          "passed": true,
+          "passed_attempt": 1,
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "SUCCESS",
+              "error": null,
+              "passed": true,
+              "input_tokens": 42785,
+              "output_tokens": 10924,
+              "cache_read_tokens": 190705,
+              "cache_creation_tokens": 0,
+              "thinking_tokens": 4798,
+              "non_cached_tokens": 53709,
+              "total_tokens": 244414,
+              "num_turns": 1,
+              "duration_s": 195.132,
+              "cost_usd": null,
+              "verify": {
+                "task_id": "slotted_block",
+                "passed": true,
+                "mesh_count": 1,
+                "verts": 144,
+                "faces": 288,
+                "nan_verts": 0,
+                "non_manifold_edges": 0,
+                "boundary_edges": 0,
+                "non_manifold_verts": 0,
+                "watertight": true,
+                "components": 1,
+                "bbox_min": [
+                  -1.5,
+                  -1.0,
+                  -0.6
+                ],
+                "bbox_max": [
+                  1.5,
+                  1.0,
+                  0.6
+                ],
+                "bbox_err": 0.0,
+                "bbox_tol": 0.114,
+                "volume": 5.307932,
+                "volume_range": [
+                  4.8,
+                  5.8
+                ],
+                "solid_probes_passed": 5,
+                "solid_probes_failed": 0,
+                "void_probes_passed": 5,
+                "void_probes_failed": 0,
+                "failed_probe_details": [],
+                "input": "C:\\chisel\\bench\\runs\\baseline_flash_20261202_221854\\frugal__flash__slotted_block__a1\\out.blend"
+              }
+            }
+          ]
+        },
+        "stepped_shaft": {
+          "task_id": "stepped_shaft",
+          "category": "assembly",
+          "passed": true,
+          "passed_attempt": 1,
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "SUCCESS",
+              "error": null,
+              "passed": true,
+              "input_tokens": 38898,
+              "output_tokens": 12197,
+              "cache_read_tokens": 226199,
+              "cache_creation_tokens": 0,
+              "thinking_tokens": 9093,
+              "non_cached_tokens": 51095,
+              "total_tokens": 277294,
+              "num_turns": 1,
+              "duration_s": 212.46,
+              "cost_usd": null,
+              "verify": {
+                "task_id": "stepped_shaft",
+                "passed": true,
+                "mesh_count": 1,
+                "verts": 1282,
+                "faces": 1408,
+                "nan_verts": 0,
+                "non_manifold_edges": 0,
+                "boundary_edges": 0,
+                "non_manifold_verts": 0,
+                "watertight": true,
+                "components": 1,
+                "bbox_min": [
+                  -0.9,
+                  -0.9,
+                  0.0
+                ],
+                "bbox_max": [
+                  0.9,
+                  0.9,
+                  3.6
+                ],
+                "bbox_err": 0.0,
+                "bbox_tol": 0.132272,
+                "volume": 3.60039,
+                "volume_range": [
+                  3.2,
+                  4.0
+                ],
+                "solid_probes_passed": 5,
+                "solid_probes_failed": 0,
+                "void_probes_passed": 4,
+                "void_probes_failed": 0,
+                "failed_probe_details": [],
+                "input": "C:\\chisel\\bench\\runs\\baseline_flash_20261202_221854\\frugal__flash__stepped_shaft__a1\\out.blend"
+              }
+            }
+          ]
+        },
+        "table_frame": {
+          "task_id": "table_frame",
+          "category": "assembly",
+          "passed": true,
+          "passed_attempt": 1,
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "SUCCESS",
+              "error": null,
+              "passed": true,
+              "input_tokens": 76523,
+              "output_tokens": 11593,
+              "cache_read_tokens": 138794,
+              "cache_creation_tokens": 0,
+              "thinking_tokens": 7770,
+              "non_cached_tokens": 88116,
+              "total_tokens": 226910,
+              "num_turns": 1,
+              "duration_s": 272.724,
+              "cost_usd": null,
+              "verify": {
+                "task_id": "table_frame",
+                "passed": true,
+                "mesh_count": 1,
+                "verts": 88,
+                "faces": 86,
+                "nan_verts": 0,
+                "non_manifold_edges": 0,
+                "boundary_edges": 0,
+                "non_manifold_verts": 0,
+                "watertight": true,
+                "components": 1,
+                "bbox_min": [
+                  -1.2,
+                  -0.7,
+                  0.0
+                ],
+                "bbox_max": [
+                  1.2,
+                  0.7,
+                  1.0
+                ],
+                "bbox_err": 0.0,
+                "bbox_tol": 0.088589,
+                "volume": 0.453888,
+                "volume_range": [
+                  0.4,
+                  0.52
+                ],
+                "solid_probes_passed": 5,
+                "solid_probes_failed": 0,
+                "void_probes_passed": 4,
+                "void_probes_failed": 0,
+                "failed_probe_details": [],
+                "input": "C:\\chisel\\bench\\runs\\baseline_flash_20261202_221854\\frugal__flash__table_frame__a1\\out.blend"
+              }
+            }
+          ]
+        },
+        "beveled_enclosure": {
+          "task_id": "beveled_enclosure",
+          "category": "assembly",
+          "passed": true,
+          "passed_attempt": 3,
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "error",
+              "error": "rc=3: [agy] print timeout after 6m0s with turn in progress; returning partial output\nerror: print timeout after 6m0s with the turn still in progress; the response is partial\nAGY_ERROR: {\"short_error\":\"print timeout after 6m0s with the turn still in progress; the response is partial\",\"status\":\"DEADLINE_EXCEEDED\",\"retryable\":false,\"reason\":\"print_timeout\"}",
+              "passed": false,
+              "input_tokens": 50413,
+              "output_tokens": 22338,
+              "cache_read_tokens": 264990,
+              "cache_creation_tokens": 0,
+              "thinking_tokens": 16511,
+              "non_cached_tokens": 72751,
+              "total_tokens": 337741,
+              "num_turns": 1,
+              "duration_s": 345.248,
+              "cost_usd": null,
+              "verify": {
+                "task_id": "beveled_enclosure",
+                "passed": false,
+                "mesh_count": 0,
+                "verts": 0,
+                "faces": 0,
+                "nan_verts": 0,
+                "non_manifold_edges": 0,
+                "boundary_edges": 0,
+                "non_manifold_verts": 0,
+                "watertight": false,
+                "components": 0,
+                "bbox_min": null,
+                "bbox_max": null,
+                "bbox_err": null,
+                "bbox_tol": 0.091586,
+                "volume": 0.0,
+                "volume_range": [
+                  0.85,
+                  1.65
+                ],
+                "solid_probes_passed": 0,
+                "solid_probes_failed": 5,
+                "void_probes_passed": 4,
+                "void_probes_failed": 0,
+                "failed_probe_details": [
+                  {
+                    "kind": "solid",
+                    "point": [
+                      0.0,
+                      0.0,
+                      0.075
+                    ],
+                    "inside_votes": 0
+                  },
+                  {
+                    "kind": "solid",
+                    "point": [
+                      1.125,
+                      0.0,
+                      0.5
+                    ],
+                    "inside_votes": 0
+                  },
+                  {
+                    "kind": "solid",
+                    "point": [
+                      -1.125,
+                      0.0,
+                      0.5
+                    ],
+                    "inside_votes": 0
+                  },
+                  {
+                    "kind": "solid",
+                    "point": [
+                      0.0,
+                      0.725,
+                      0.5
+                    ],
+                    "inside_votes": 0
+                  },
+                  {
+                    "kind": "solid",
+                    "point": [
+                      0.0,
+                      -0.725,
+                      0.5
+                    ],
+                    "inside_votes": 0
+                  }
+                ],
+                "input": "C:\\chisel\\bench\\runs\\baseline_flash_20261202_221854\\frugal__flash__beveled_enclosure__a1\\out.blend"
+              }
+            },
+            {
+              "attempt": 2,
+              "status": "error",
+              "error": "rc=3: [agy] print timeout after 6m0s with turn in progress; returning partial output\nerror: print timeout after 6m0s with the turn still in progress; the response is partial\nAGY_ERROR: {\"short_error\":\"print timeout after 6m0s with the turn still in progress; the response is partial\",\"status\":\"DEADLINE_EXCEEDED\",\"retryable\":false,\"reason\":\"print_timeout\"}",
+              "passed": false,
+              "input_tokens": 41557,
+              "output_tokens": 22299,
+              "cache_read_tokens": 296686,
+              "cache_creation_tokens": 0,
+              "thinking_tokens": 17314,
+              "non_cached_tokens": 63856,
+              "total_tokens": 360542,
+              "num_turns": 1,
+              "duration_s": 356.47,
+              "cost_usd": null,
+              "verify": {
+                "task_id": "beveled_enclosure",
+                "passed": false,
+                "mesh_count": 0,
+                "verts": 0,
+                "faces": 0,
+                "nan_verts": 0,
+                "non_manifold_edges": 0,
+                "boundary_edges": 0,
+                "non_manifold_verts": 0,
+                "watertight": false,
+                "components": 0,
+                "bbox_min": null,
+                "bbox_max": null,
+                "bbox_err": null,
+                "bbox_tol": 0.091586,
+                "volume": 0.0,
+                "volume_range": [
+                  0.85,
+                  1.65
+                ],
+                "solid_probes_passed": 0,
+                "solid_probes_failed": 5,
+                "void_probes_passed": 4,
+                "void_probes_failed": 0,
+                "failed_probe_details": [
+                  {
+                    "kind": "solid",
+                    "point": [
+                      0.0,
+                      0.0,
+                      0.075
+                    ],
+                    "inside_votes": 0
+                  },
+                  {
+                    "kind": "solid",
+                    "point": [
+                      1.125,
+                      0.0,
+                      0.5
+                    ],
+                    "inside_votes": 0
+                  },
+                  {
+                    "kind": "solid",
+                    "point": [
+                      -1.125,
+                      0.0,
+                      0.5
+                    ],
+                    "inside_votes": 0
+                  },
+                  {
+                    "kind": "solid",
+                    "point": [
+                      0.0,
+                      0.725,
+                      0.5
+                    ],
+                    "inside_votes": 0
+                  },
+                  {
+                    "kind": "solid",
+                    "point": [
+                      0.0,
+                      -0.725,
+                      0.5
+                    ],
+                    "inside_votes": 0
+                  }
+                ],
+                "input": "C:\\chisel\\bench\\runs\\baseline_flash_20261202_221854\\frugal__flash__beveled_enclosure__a2\\out.blend"
+              }
+            },
+            {
+              "attempt": 3,
+              "status": "error",
+              "error": "rc=3: [agy] print timeout after 6m0s with turn in progress; returning partial output\nerror: print timeout after 6m0s with the turn still in progress; the response is partial\nAGY_ERROR: {\"short_error\":\"print timeout after 6m0s with the turn still in progress; the response is partial\",\"status\":\"DEADLINE_EXCEEDED\",\"retryable\":false,\"reason\":\"print_timeout\"}",
+              "passed": true,
+              "input_tokens": 93557,
+              "output_tokens": 23737,
+              "cache_read_tokens": 197911,
+              "cache_creation_tokens": 0,
+              "thinking_tokens": 17558,
+              "non_cached_tokens": 117294,
+              "total_tokens": 315205,
+              "num_turns": 1,
+              "duration_s": 359.897,
+              "cost_usd": null,
+              "verify": {
+                "task_id": "beveled_enclosure",
+                "passed": true,
+                "mesh_count": 1,
+                "verts": 40,
+                "faces": 44,
+                "nan_verts": 0,
+                "non_manifold_edges": 0,
+                "boundary_edges": 0,
+                "non_manifold_verts": 0,
+                "watertight": true,
+                "components": 1,
+                "bbox_min": [
+                  -1.2,
+                  -0.8,
+                  0.0
+                ],
+                "bbox_max": [
+                  1.2,
+                  0.8,
+                  1.0
+                ],
+                "bbox_err": 0.0,
+                "bbox_tol": 0.091586,
+                "volume": 1.497,
+                "volume_range": [
+                  0.85,
+                  1.65
+                ],
+                "solid_probes_passed": 5,
+                "solid_probes_failed": 0,
+                "void_probes_passed": 4,
+                "void_probes_failed": 0,
+                "failed_probe_details": [],
+                "input": "C:\\chisel\\bench\\runs\\baseline_flash_20261202_221854\\frugal__flash__beveled_enclosure__a3\\out.blend"
+              }
+            }
+          ]
+        },
+        "hex_nut": {
+          "task_id": "hex_nut",
+          "category": "assembly",
+          "passed": true,
+          "passed_attempt": 1,
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "error",
+              "error": "rc=3: [agy] print timeout after 6m0s with turn in progress; returning partial output\nerror: print timeout after 6m0s with the turn still in progress; the response is partial\nAGY_ERROR: {\"short_error\":\"print timeout after 6m0s with the turn still in progress; the response is partial\",\"status\":\"DEADLINE_EXCEEDED\",\"retryable\":false,\"reason\":\"print_timeout\"}",
+              "passed": true,
+              "input_tokens": 50474,
+              "output_tokens": 21702,
+              "cache_read_tokens": 369488,
+              "cache_creation_tokens": 0,
+              "thinking_tokens": 13906,
+              "non_cached_tokens": 72176,
+              "total_tokens": 441664,
+              "num_turns": 1,
+              "duration_s": 357.504,
+              "cost_usd": null,
+              "verify": {
+                "task_id": "hex_nut",
+                "passed": true,
+                "mesh_count": 1,
+                "verts": 216,
+                "faces": 318,
+                "nan_verts": 0,
+                "non_manifold_edges": 0,
+                "boundary_edges": 0,
+                "non_manifold_verts": 0,
+                "watertight": true,
+                "components": 1,
+                "bbox_min": [
+                  -1.0,
+                  -0.866025,
+                  -0.4
+                ],
+                "bbox_max": [
+                  1.0,
+                  0.866025,
+                  0.4
+                ],
+                "bbox_err": 2.5e-05,
+                "bbox_tol": 0.082921,
+                "volume": 1.3929,
+                "volume_range": [
+                  1.15,
+                  1.65
+                ],
+                "solid_probes_passed": 4,
+                "solid_probes_failed": 0,
+                "void_probes_passed": 4,
+                "void_probes_failed": 0,
+                "failed_probe_details": [],
+                "input": "C:\\chisel\\bench\\runs\\baseline_flash_20261202_221854\\frugal__flash__hex_nut__a1\\out.blend"
+              }
+            }
+          ]
+        },
+        "subdiv_mug": {
+          "task_id": "subdiv_mug",
+          "category": "subdiv",
+          "passed": false,
+          "passed_attempt": null,
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "error",
+              "error": "rc=3: [agy] print timeout after 6m0s with turn in progress; returning partial output\nerror: print timeout after 6m0s with the turn still in progress; the response is partial\nAGY_ERROR: {\"short_error\":\"print timeout after 6m0s with the turn still in progress; the response is partial\",\"status\":\"DEADLINE_EXCEEDED\",\"retryable\":false,\"reason\":\"print_timeout\"}",
+              "passed": false,
+              "input_tokens": 24598,
+              "output_tokens": 908,
+              "cache_read_tokens": 22290,
+              "cache_creation_tokens": 0,
+              "thinking_tokens": 596,
+              "non_cached_tokens": 25506,
+              "total_tokens": 47796,
+              "num_turns": 1,
+              "duration_s": 34.212,
+              "cost_usd": null,
+              "verify": {
+                "task_id": "subdiv_mug",
+                "passed": false,
+                "mesh_count": 0,
+                "verts": 0,
+                "faces": 0,
+                "nan_verts": 0,
+                "non_manifold_edges": 0,
+                "boundary_edges": 0,
+                "non_manifold_verts": 0,
+                "watertight": false,
+                "components": 0,
+                "bbox_min": null,
+                "bbox_max": null,
+                "bbox_err": null,
+                "bbox_tol": 0.08,
+                "volume": 0.0,
+                "volume_range": [
+                  0.45,
+                  1.05
+                ],
+                "solid_probes_passed": 0,
+                "solid_probes_failed": 5,
+                "void_probes_passed": 4,
+                "void_probes_failed": 0,
+                "failed_probe_details": [
+                  {
+                    "kind": "solid",
+                    "point": [
+                      0.0,
+                      0.0,
+                      0.07
+                    ],
+                    "inside_votes": 0
+                  },
+                  {
+                    "kind": "solid",
+                    "point": [
+                      -0.54,
+                      0.0,
+                      0.7
+                    ],
+                    "inside_votes": 0
+                  },
+                  {
+                    "kind": "solid",
+                    "point": [
+                      0.0,
+                      0.54,
+                      0.7
+                    ],
+                    "inside_votes": 0
+                  },
+                  {
+                    "kind": "solid",
+                    "point": [
+                      0.0,
+                      -0.54,
+                      0.7
+                    ],
+                    "inside_votes": 0
+                  },
+                  {
+                    "kind": "solid",
+                    "point": [
+                      0.97,
+                      0.0,
+                      0.7
+                    ],
+                    "inside_votes": 0
+                  }
+                ],
+                "input": "C:\\chisel\\bench\\runs\\baseline_flash_20261202_221854\\frugal__flash__subdiv_mug__a1\\out.blend"
+              }
+            },
+            {
+              "attempt": 2,
+              "status": "error",
+              "error": "rc=3: [agy] print timeout after 6m0s with turn in progress; returning partial output\nerror: print timeout after 6m0s with the turn still in progress; the response is partial\nAGY_ERROR: {\"short_error\":\"print timeout after 6m0s with the turn still in progress; the response is partial\",\"status\":\"DEADLINE_EXCEEDED\",\"retryable\":false,\"reason\":\"print_timeout\"}",
+              "passed": false,
+              "input_tokens": 37989,
+              "output_tokens": 1091,
+              "cache_read_tokens": 132956,
+              "cache_creation_tokens": 0,
+              "thinking_tokens": 676,
+              "non_cached_tokens": 39080,
+              "total_tokens": 172036,
+              "num_turns": 1,
+              "duration_s": 72.441,
+              "cost_usd": null,
+              "verify": {
+                "task_id": "subdiv_mug",
+                "passed": false,
+                "mesh_count": 0,
+                "verts": 0,
+                "faces": 0,
+                "nan_verts": 0,
+                "non_manifold_edges": 0,
+                "boundary_edges": 0,
+                "non_manifold_verts": 0,
+                "watertight": false,
+                "components": 0,
+                "bbox_min": null,
+                "bbox_max": null,
+                "bbox_err": null,
+                "bbox_tol": 0.08,
+                "volume": 0.0,
+                "volume_range": [
+                  0.45,
+                  1.05
+                ],
+                "solid_probes_passed": 0,
+                "solid_probes_failed": 5,
+                "void_probes_passed": 4,
+                "void_probes_failed": 0,
+                "failed_probe_details": [
+                  {
+                    "kind": "solid",
+                    "point": [
+                      0.0,
+                      0.0,
+                      0.07
+                    ],
+                    "inside_votes": 0
+                  },
+                  {
+                    "kind": "solid",
+                    "point": [
+                      -0.54,
+                      0.0,
+                      0.7
+                    ],
+                    "inside_votes": 0
+                  },
+                  {
+                    "kind": "solid",
+                    "point": [
+                      0.0,
+                      0.54,
+                      0.7
+                    ],
+                    "inside_votes": 0
+                  },
+                  {
+                    "kind": "solid",
+                    "point": [
+                      0.0,
+                      -0.54,
+                      0.7
+                    ],
+                    "inside_votes": 0
+                  },
+                  {
+                    "kind": "solid",
+                    "point": [
+                      0.97,
+                      0.0,
+                      0.7
+                    ],
+                    "inside_votes": 0
+                  }
+                ],
+                "input": "C:\\chisel\\bench\\runs\\baseline_flash_20261202_221854\\frugal__flash__subdiv_mug__a2\\out.blend"
+              }
+            },
+            {
+              "attempt": 3,
+              "status": "error",
+              "error": "rc=3: [agy] print timeout after 6m0s with turn in progress; returning partial output\nerror: print timeout after 6m0s with the turn still in progress; the response is partial\nAGY_ERROR: {\"short_error\":\"print timeout after 6m0s with the turn still in progress; the response is partial\",\"status\":\"DEADLINE_EXCEEDED\",\"retryable\":false,\"reason\":\"print_timeout\"}",
+              "passed": false,
+              "input_tokens": 27237,
+              "output_tokens": 1117,
+              "cache_read_tokens": 44897,
+              "cache_creation_tokens": 0,
+              "thinking_tokens": 725,
+              "non_cached_tokens": 28354,
+              "total_tokens": 73251,
+              "num_turns": 1,
+              "duration_s": 39.448,
+              "cost_usd": null,
+              "verify": {
+                "task_id": "subdiv_mug",
+                "passed": false,
+                "mesh_count": 0,
+                "verts": 0,
+                "faces": 0,
+                "nan_verts": 0,
+                "non_manifold_edges": 0,
+                "boundary_edges": 0,
+                "non_manifold_verts": 0,
+                "watertight": false,
+                "components": 0,
+                "bbox_min": null,
+                "bbox_max": null,
+                "bbox_err": null,
+                "bbox_tol": 0.08,
+                "volume": 0.0,
+                "volume_range": [
+                  0.45,
+                  1.05
+                ],
+                "solid_probes_passed": 0,
+                "solid_probes_failed": 5,
+                "void_probes_passed": 4,
+                "void_probes_failed": 0,
+                "failed_probe_details": [
+                  {
+                    "kind": "solid",
+                    "point": [
+                      0.0,
+                      0.0,
+                      0.07
+                    ],
+                    "inside_votes": 0
+                  },
+                  {
+                    "kind": "solid",
+                    "point": [
+                      -0.54,
+                      0.0,
+                      0.7
+                    ],
+                    "inside_votes": 0
+                  },
+                  {
+                    "kind": "solid",
+                    "point": [
+                      0.0,
+                      0.54,
+                      0.7
+                    ],
+                    "inside_votes": 0
+                  },
+                  {
+                    "kind": "solid",
+                    "point": [
+                      0.0,
+                      -0.54,
+                      0.7
+                    ],
+                    "inside_votes": 0
+                  },
+                  {
+                    "kind": "solid",
+                    "point": [
+                      0.97,
+                      0.0,
+                      0.7
+                    ],
+                    "inside_votes": 0
+                  }
+                ],
+                "input": "C:\\chisel\\bench\\runs\\baseline_flash_20261202_221854\\frugal__flash__subdiv_mug__a3\\out.blend"
+              }
+            }
+          ]
+        },
+        "pedestal_bowl": {
+          "task_id": "pedestal_bowl",
+          "category": "subdiv",
+          "passed": false,
+          "passed_attempt": null,
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "error",
+              "error": "rc=3: [agy] print timeout after 6m0s with turn in progress; returning partial output\nerror: print timeout after 6m0s with the turn still in progress; the response is partial\nAGY_ERROR: {\"short_error\":\"print timeout after 6m0s with the turn still in progress; the response is partial\",\"status\":\"DEADLINE_EXCEEDED\",\"retryable\":false,\"reason\":\"print_timeout\"}",
+              "passed": false,
+              "input_tokens": 31089,
+              "output_tokens": 942,
+              "cache_read_tokens": 64606,
+              "cache_creation_tokens": 0,
+              "thinking_tokens": 667,
+              "non_cached_tokens": 32031,
+              "total_tokens": 96637,
+              "num_turns": 1,
+              "duration_s": 45.336,
+              "cost_usd": null,
+              "verify": {
+                "task_id": "pedestal_bowl",
+                "passed": false,
+                "mesh_count": 0,
+                "verts": 0,
+                "faces": 0,
+                "nan_verts": 0,
+                "non_manifold_edges": 0,
+                "boundary_edges": 0,
+                "non_manifold_verts": 0,
+                "watertight": false,
+                "components": 0,
+                "bbox_min": null,
+                "bbox_max": null,
+                "bbox_err": null,
+                "bbox_tol": 0.093386,
+                "volume": 0.0,
+                "volume_range": [
+                  0.45,
+                  1.35
+                ],
+                "solid_probes_passed": 0,
+                "solid_probes_failed": 4,
+                "void_probes_passed": 4,
+                "void_probes_failed": 0,
+                "failed_probe_details": [
+                  {
+                    "kind": "solid",
+                    "point": [
+                      0.0,
+                      0.0,
+                      0.075
+                    ],
+                    "inside_votes": 0
+                  },
+                  {
+                    "kind": "solid",
+                    "point": [
+                      0.4,
+                      0.0,
+                      0.075
+                    ],
+                    "inside_votes": 0
+                  },
+                  {
+                    "kind": "solid",
+                    "point": [
+                      0.0,
+                      0.0,
+                      0.38
+                    ],
+                    "inside_votes": 0
+                  },
+                  {
+                    "kind": "solid",
+                    "point": [
+                      0.0,
+                      0.0,
+                      0.64
+                    ],
+                    "inside_votes": 0
+                  }
+                ],
+                "input": "C:\\chisel\\bench\\runs\\baseline_flash_20261202_221854\\frugal__flash__pedestal_bowl__a1\\out.blend"
+              }
+            },
+            {
+              "attempt": 2,
+              "status": "error",
+              "error": "rc=3: [agy] print timeout after 6m0s with turn in progress; returning partial output\nerror: print timeout after 6m0s with the turn still in progress; the response is partial\nAGY_ERROR: {\"short_error\":\"print timeout after 6m0s with the turn still in progress; the response is partial\",\"status\":\"DEADLINE_EXCEEDED\",\"retryable\":false,\"reason\":\"print_timeout\"}",
+              "passed": false,
+              "input_tokens": 33312,
+              "output_tokens": 1081,
+              "cache_read_tokens": 87550,
+              "cache_creation_tokens": 0,
+              "thinking_tokens": 729,
+              "non_cached_tokens": 34393,
+              "total_tokens": 121943,
+              "num_turns": 1,
+              "duration_s": 58.377,
+              "cost_usd": null,
+              "verify": {
+                "task_id": "pedestal_bowl",
+                "passed": false,
+                "mesh_count": 0,
+                "verts": 0,
+                "faces": 0,
+                "nan_verts": 0,
+                "non_manifold_edges": 0,
+                "boundary_edges": 0,
+                "non_manifold_verts": 0,
+                "watertight": false,
+                "components": 0,
+                "bbox_min": null,
+                "bbox_max": null,
+                "bbox_err": null,
+                "bbox_tol": 0.093386,
+                "volume": 0.0,
+                "volume_range": [
+                  0.45,
+                  1.35
+                ],
+                "solid_probes_passed": 0,
+                "solid_probes_failed": 4,
+                "void_probes_passed": 4,
+                "void_probes_failed": 0,
+                "failed_probe_details": [
+                  {
+                    "kind": "solid",
+                    "point": [
+                      0.0,
+                      0.0,
+                      0.075
+                    ],
+                    "inside_votes": 0
+                  },
+                  {
+                    "kind": "solid",
+                    "point": [
+                      0.4,
+                      0.0,
+                      0.075
+                    ],
+                    "inside_votes": 0
+                  },
+                  {
+                    "kind": "solid",
+                    "point": [
+                      0.0,
+                      0.0,
+                      0.38
+                    ],
+                    "inside_votes": 0
+                  },
+                  {
+                    "kind": "solid",
+                    "point": [
+                      0.0,
+                      0.0,
+                      0.64
+                    ],
+                    "inside_votes": 0
+                  }
+                ],
+                "input": "C:\\chisel\\bench\\runs\\baseline_flash_20261202_221854\\frugal__flash__pedestal_bowl__a2\\out.blend"
+              }
+            },
+            {
+              "attempt": 3,
+              "status": "error",
+              "error": "rc=3: [agy] print timeout after 6m0s with turn in progress; returning partial output\nerror: print timeout after 6m0s with the turn still in progress; the response is partial\nAGY_ERROR: {\"short_error\":\"print timeout after 6m0s with the turn still in progress; the response is partial\",\"status\":\"DEADLINE_EXCEEDED\",\"retryable\":false,\"reason\":\"print_timeout\"}",
+              "passed": false,
+              "input_tokens": 32872,
+              "output_tokens": 915,
+              "cache_read_tokens": 87007,
+              "cache_creation_tokens": 0,
+              "thinking_tokens": 555,
+              "non_cached_tokens": 33787,
+              "total_tokens": 120794,
+              "num_turns": 1,
+              "duration_s": 57.368,
+              "cost_usd": null,
+              "verify": {
+                "task_id": "pedestal_bowl",
+                "passed": false,
+                "mesh_count": 0,
+                "verts": 0,
+                "faces": 0,
+                "nan_verts": 0,
+                "non_manifold_edges": 0,
+                "boundary_edges": 0,
+                "non_manifold_verts": 0,
+                "watertight": false,
+                "components": 0,
+                "bbox_min": null,
+                "bbox_max": null,
+                "bbox_err": null,
+                "bbox_tol": 0.093386,
+                "volume": 0.0,
+                "volume_range": [
+                  0.45,
+                  1.35
+                ],
+                "solid_probes_passed": 0,
+                "solid_probes_failed": 4,
+                "void_probes_passed": 4,
+                "void_probes_failed": 0,
+                "failed_probe_details": [
+                  {
+                    "kind": "solid",
+                    "point": [
+                      0.0,
+                      0.0,
+                      0.075
+                    ],
+                    "inside_votes": 0
+                  },
+                  {
+                    "kind": "solid",
+                    "point": [
+                      0.4,
+                      0.0,
+                      0.075
+                    ],
+                    "inside_votes": 0
+                  },
+                  {
+                    "kind": "solid",
+                    "point": [
+                      0.0,
+                      0.0,
+                      0.38
+                    ],
+                    "inside_votes": 0
+                  },
+                  {
+                    "kind": "solid",
+                    "point": [
+                      0.0,
+                      0.0,
+                      0.64
+                    ],
+                    "inside_votes": 0
+                  }
+                ],
+                "input": "C:\\chisel\\bench\\runs\\baseline_flash_20261202_221854\\frugal__flash__pedestal_bowl__a3\\out.blend"
+              }
+            }
+          ]
+        },
+        "arched_bridge": {
+          "task_id": "arched_bridge",
+          "category": "subdiv",
+          "passed": true,
+          "passed_attempt": 1,
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "error",
+              "error": "rc=3: [agy] print timeout after 6m0s with turn in progress; returning partial output\nerror: print timeout after 6m0s with the turn still in progress; the response is partial\nAGY_ERROR: {\"short_error\":\"print timeout after 6m0s with the turn still in progress; the response is partial\",\"status\":\"DEADLINE_EXCEEDED\",\"retryable\":false,\"reason\":\"print_timeout\"}",
+              "passed": true,
+              "input_tokens": 51592,
+              "output_tokens": 17113,
+              "cache_read_tokens": 268150,
+              "cache_creation_tokens": 0,
+              "thinking_tokens": 10587,
+              "non_cached_tokens": 68705,
+              "total_tokens": 336855,
+              "num_turns": 1,
+              "duration_s": 352.108,
+              "cost_usd": null,
+              "verify": {
+                "task_id": "arched_bridge",
+                "passed": true,
+                "mesh_count": 1,
+                "verts": 146,
+                "faces": 205,
+                "nan_verts": 0,
+                "non_manifold_edges": 0,
+                "boundary_edges": 0,
+                "non_manifold_verts": 0,
+                "watertight": true,
+                "components": 1,
+                "bbox_min": [
+                  -2.0,
+                  -0.6,
+                  0.0
+                ],
+                "bbox_max": [
+                  2.0,
+                  0.6,
+                  1.6
+                ],
+                "bbox_err": 0.0,
+                "bbox_tol": 0.134164,
+                "volume": 5.370278,
+                "volume_range": [
+                  4.8,
+                  5.85
+                ],
+                "solid_probes_passed": 5,
+                "solid_probes_failed": 0,
+                "void_probes_passed": 4,
+                "void_probes_failed": 0,
+                "failed_probe_details": [],
+                "input": "C:\\chisel\\bench\\runs\\baseline_flash_20261202_221854\\frugal__flash__arched_bridge__a1\\out.blend"
+              }
+            }
+          ]
+        },
+        "chess_pawn": {
+          "task_id": "chess_pawn",
+          "category": "subdiv",
+          "passed": true,
+          "passed_attempt": 1,
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "SUCCESS",
+              "error": null,
+              "passed": true,
+              "input_tokens": 61181,
+              "output_tokens": 23818,
+              "cache_read_tokens": 225569,
+              "cache_creation_tokens": 0,
+              "thinking_tokens": 18427,
+              "non_cached_tokens": 84999,
+              "total_tokens": 310568,
+              "num_turns": 1,
+              "duration_s": 349.806,
+              "cost_usd": null,
+              "verify": {
+                "task_id": "chess_pawn",
+                "passed": true,
+                "mesh_count": 1,
+                "verts": 24834,
+                "faces": 24960,
+                "nan_verts": 0,
+                "non_manifold_edges": 0,
+                "boundary_edges": 0,
+                "non_manifold_verts": 0,
+                "watertight": true,
+                "components": 1,
+                "bbox_min": [
+                  -0.65,
+                  -0.65,
+                  0.0
+                ],
+                "bbox_max": [
+                  0.65,
+                  0.65,
+                  2.4
+                ],
+                "bbox_err": 0.0,
+                "bbox_tol": 0.090697,
+                "volume": 0.978639,
+                "volume_range": [
+                  0.65,
+                  1.25
+                ],
+                "solid_probes_passed": 6,
+                "solid_probes_failed": 0,
+                "void_probes_passed": 5,
+                "void_probes_failed": 0,
+                "failed_probe_details": [],
+                "input": "C:\\chisel\\bench\\runs\\baseline_flash_20261202_221854\\frugal__flash__chess_pawn__a1\\out.blend"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "blender-lab": {
+      "sonnet": {
+        "flange_plate": {
+          "task_id": "flange_plate",
+          "category": "boolean",
+          "passed": true,
+          "passed_attempt": 1,
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "SUCCESS",
+              "error": null,
+              "passed": true,
+              "input_tokens": 4,
+              "output_tokens": 1504,
+              "cache_read_tokens": 21276,
+              "cache_creation_tokens": 7796,
+              "thinking_tokens": 228,
+              "non_cached_tokens": 9304,
+              "total_tokens": 30580,
+              "num_turns": 2,
+              "duration_s": 10.653,
+              "cost_usd": 0.0483596,
+              "verify": {
+                "task_id": "flange_plate",
+                "passed": true,
+                "mesh_count": 1,
+                "verts": 1302,
+                "faces": 652,
+                "nan_verts": 0,
+                "non_manifold_edges": 0,
+                "boundary_edges": 0,
+                "non_manifold_verts": 0,
+                "watertight": true,
+                "components": 1,
+                "bbox_min": [
+                  -2.0,
+                  -1.0,
+                  -0.2
+                ],
+                "bbox_max": [
+                  2.0,
+                  1.0,
+                  0.2
+                ],
+                "bbox_err": 0.0,
+                "bbox_tol": 0.1347,
+                "volume": 2.571934,
+                "volume_range": [
+                  2.3,
+                  2.85
+                ],
+                "solid_probes_passed": 5,
+                "solid_probes_failed": 0,
+                "void_probes_passed": 5,
+                "void_probes_failed": 0,
+                "failed_probe_details": [],
+                "input": "C:\\chisel\\bench\\runs\\baseline_sonnet_20261202_221848\\blender-lab__sonnet__flange_plate__a1\\out.blend"
+              }
+            }
+          ]
+        },
+        "l_bracket": {
+          "task_id": "l_bracket",
+          "category": "boolean",
+          "passed": true,
+          "passed_attempt": 1,
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "SUCCESS",
+              "error": null,
+              "passed": true,
+              "input_tokens": 4,
+              "output_tokens": 1542,
+              "cache_read_tokens": 21291,
+              "cache_creation_tokens": 7765,
+              "thinking_tokens": 126,
+              "non_cached_tokens": 9311,
+              "total_tokens": 30602,
+              "num_turns": 2,
+              "duration_s": 10.226,
+              "cost_usd": 0.0486171,
+              "verify": {
+                "task_id": "l_bracket",
+                "passed": true,
+                "mesh_count": 1,
+                "verts": 524,
+                "faces": 268,
+                "nan_verts": 0,
+                "non_manifold_edges": 0,
+                "boundary_edges": 0,
+                "non_manifold_verts": 0,
+                "watertight": true,
+                "components": 1,
+                "bbox_min": [
+                  -1.0,
+                  -0.5,
+                  -1.0
+                ],
+                "bbox_max": [
+                  1.0,
+                  0.5,
+                  1.0
+                ],
+                "bbox_err": 0.0,
+                "bbox_tol": 0.09,
+                "volume": 1.282983,
+                "volume_range": [
+                  1.15,
+                  1.42
+                ],
+                "solid_probes_passed": 5,
+                "solid_probes_failed": 0,
+                "void_probes_passed": 4,
+                "void_probes_failed": 0,
+                "failed_probe_details": [],
+                "input": "C:\\chisel\\bench\\runs\\baseline_sonnet_20261202_221848\\blender-lab__sonnet__l_bracket__a1\\out.blend"
+              }
+            }
+          ]
+        },
+        "pipe_tee": {
+          "task_id": "pipe_tee",
+          "category": "boolean",
+          "passed": true,
+          "passed_attempt": 1,
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "SUCCESS",
+              "error": null,
+              "passed": true,
+              "input_tokens": 4,
+              "output_tokens": 1914,
+              "cache_read_tokens": 21241,
+              "cache_creation_tokens": 8184,
+              "thinking_tokens": 337,
+              "non_cached_tokens": 10102,
+              "total_tokens": 31343,
+              "num_turns": 2,
+              "duration_s": 13.333,
+              "cost_usd": 0.0540081,
+              "verify": {
+                "task_id": "pipe_tee",
+                "passed": true,
+                "mesh_count": 1,
+                "verts": 1176,
+                "faces": 594,
+                "nan_verts": 0,
+                "non_manifold_edges": 0,
+                "boundary_edges": 0,
+                "non_manifold_verts": 0,
+                "watertight": true,
+                "components": 1,
+                "bbox_min": [
+                  -2.0,
+                  -0.6,
+                  -0.6
+                ],
+                "bbox_max": [
+                  2.0,
+                  0.6,
+                  2.0
+                ],
+                "bbox_err": 0.0,
+                "bbox_tol": 0.14758,
+                "volume": 3.131175,
+                "volume_range": [
+                  2.6,
+                  3.8
+                ],
+                "solid_probes_passed": 4,
+                "solid_probes_failed": 0,
+                "void_probes_passed": 6,
+                "void_probes_failed": 0,
+                "failed_probe_details": [],
+                "input": "C:\\chisel\\bench\\runs\\baseline_sonnet_20261202_221848\\blender-lab__sonnet__pipe_tee__a1\\out.blend"
+              }
+            }
+          ]
+        },
+        "slotted_block": {
+          "task_id": "slotted_block",
+          "category": "boolean",
+          "passed": true,
+          "passed_attempt": 1,
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "SUCCESS",
+              "error": null,
+              "passed": true,
+              "input_tokens": 4,
+              "output_tokens": 1533,
+              "cache_read_tokens": 21263,
+              "cache_creation_tokens": 7810,
+              "thinking_tokens": 182,
+              "non_cached_tokens": 9347,
+              "total_tokens": 30610,
+              "num_turns": 2,
+              "duration_s": 10.193,
+              "cost_usd": 0.0487043,
+              "verify": {
+                "task_id": "slotted_block",
+                "passed": true,
+                "mesh_count": 1,
+                "verts": 272,
+                "faces": 140,
+                "nan_verts": 0,
+                "non_manifold_edges": 0,
+                "boundary_edges": 0,
+                "non_manifold_verts": 0,
+                "watertight": true,
+                "components": 1,
+                "bbox_min": [
+                  -1.5,
+                  -1.0,
+                  -0.6
+                ],
+                "bbox_max": [
+                  1.5,
+                  1.0,
+                  0.6
+                ],
+                "bbox_err": 0.0,
+                "bbox_tol": 0.114,
+                "volume": 5.307459,
+                "volume_range": [
+                  4.8,
+                  5.8
+                ],
+                "solid_probes_passed": 5,
+                "solid_probes_failed": 0,
+                "void_probes_passed": 5,
+                "void_probes_failed": 0,
+                "failed_probe_details": [],
+                "input": "C:\\chisel\\bench\\runs\\baseline_sonnet_20261202_221848\\blender-lab__sonnet__slotted_block__a1\\out.blend"
+              }
+            }
+          ]
+        },
+        "stepped_shaft": {
+          "task_id": "stepped_shaft",
+          "category": "assembly",
+          "passed": true,
+          "passed_attempt": 1,
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "SUCCESS",
+              "error": null,
+              "passed": true,
+              "input_tokens": 4,
+              "output_tokens": 1111,
+              "cache_read_tokens": 21277,
+              "cache_creation_tokens": 7462,
+              "thinking_tokens": 88,
+              "non_cached_tokens": 8577,
+              "total_tokens": 29854,
+              "num_turns": 2,
+              "duration_s": 8.076,
+              "cost_usd": 0.0430937,
+              "verify": {
+                "task_id": "stepped_shaft",
+                "passed": true,
+                "mesh_count": 1,
+                "verts": 1280,
+                "faces": 1154,
+                "nan_verts": 0,
+                "non_manifold_edges": 0,
+                "boundary_edges": 0,
+                "non_manifold_verts": 0,
+                "watertight": true,
+                "components": 1,
+                "bbox_min": [
+                  -0.9,
+                  -0.9,
+                  0.0
+                ],
+                "bbox_max": [
+                  0.9,
+                  0.9,
+                  3.6
+                ],
+                "bbox_err": 0.0,
+                "bbox_tol": 0.132272,
+                "volume": 3.60039,
+                "volume_range": [
+                  3.2,
+                  4.0
+                ],
+                "solid_probes_passed": 5,
+                "solid_probes_failed": 0,
+                "void_probes_passed": 4,
+                "void_probes_failed": 0,
+                "failed_probe_details": [],
+                "input": "C:\\chisel\\bench\\runs\\baseline_sonnet_20261202_221848\\blender-lab__sonnet__stepped_shaft__a1\\out.blend"
+              }
+            }
+          ]
+        },
+        "table_frame": {
+          "task_id": "table_frame",
+          "category": "assembly",
+          "passed": true,
+          "passed_attempt": 1,
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "SUCCESS",
+              "error": null,
+              "passed": true,
+              "input_tokens": 4,
+              "output_tokens": 1416,
+              "cache_read_tokens": 21220,
+              "cache_creation_tokens": 7718,
+              "thinking_tokens": 0,
+              "non_cached_tokens": 9138,
+              "total_tokens": 30358,
+              "num_turns": 2,
+              "duration_s": 9.629,
+              "cost_usd": 0.047161999999999996,
+              "verify": {
+                "task_id": "table_frame",
+                "passed": true,
+                "mesh_count": 1,
+                "verts": 88,
+                "faces": 86,
+                "nan_verts": 0,
+                "non_manifold_edges": 0,
+                "boundary_edges": 0,
+                "non_manifold_verts": 0,
+                "watertight": true,
+                "components": 1,
+                "bbox_min": [
+                  -1.2,
+                  -0.7,
+                  0.0
+                ],
+                "bbox_max": [
+                  1.2,
+                  0.7,
+                  1.0
+                ],
+                "bbox_err": 0.0,
+                "bbox_tol": 0.088589,
+                "volume": 0.453888,
+                "volume_range": [
+                  0.4,
+                  0.52
+                ],
+                "solid_probes_passed": 5,
+                "solid_probes_failed": 0,
+                "void_probes_passed": 4,
+                "void_probes_failed": 0,
+                "failed_probe_details": [],
+                "input": "C:\\chisel\\bench\\runs\\baseline_sonnet_20261202_221848\\blender-lab__sonnet__table_frame__a1\\out.blend"
+              }
+            }
+          ]
+        },
+        "beveled_enclosure": {
+          "task_id": "beveled_enclosure",
+          "category": "assembly",
+          "passed": true,
+          "passed_attempt": 1,
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "SUCCESS",
+              "error": null,
+              "passed": true,
+              "input_tokens": 4,
+              "output_tokens": 2085,
+              "cache_read_tokens": 21246,
+              "cache_creation_tokens": 8593,
+              "thinking_tokens": 536,
+              "non_cached_tokens": 10682,
+              "total_tokens": 31928,
+              "num_turns": 2,
+              "duration_s": 13.768,
+              "cost_usd": 0.057354600000000006,
+              "verify": {
+                "task_id": "beveled_enclosure",
+                "passed": true,
+                "mesh_count": 1,
+                "verts": 40,
+                "faces": 38,
+                "nan_verts": 0,
+                "non_manifold_edges": 0,
+                "boundary_edges": 0,
+                "non_manifold_verts": 0,
+                "watertight": true,
+                "components": 1,
+                "bbox_min": [
+                  -1.2,
+                  -0.8,
+                  0.0
+                ],
+                "bbox_max": [
+                  1.2,
+                  0.8,
+                  1.0
+                ],
+                "bbox_err": 0.0,
+                "bbox_tol": 0.091586,
+                "volume": 1.497,
+                "volume_range": [
+                  0.85,
+                  1.65
+                ],
+                "solid_probes_passed": 5,
+                "solid_probes_failed": 0,
+                "void_probes_passed": 4,
+                "void_probes_failed": 0,
+                "failed_probe_details": [],
+                "input": "C:\\chisel\\bench\\runs\\baseline_sonnet_20261202_221848\\blender-lab__sonnet__beveled_enclosure__a1\\out.blend"
+              }
+            }
+          ]
+        },
+        "hex_nut": {
+          "task_id": "hex_nut",
+          "category": "assembly",
+          "passed": true,
+          "passed_attempt": 1,
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "SUCCESS",
+              "error": null,
+              "passed": true,
+              "input_tokens": 4,
+              "output_tokens": 1534,
+              "cache_read_tokens": 21264,
+              "cache_creation_tokens": 7795,
+              "thinking_tokens": 0,
+              "non_cached_tokens": 9333,
+              "total_tokens": 30597,
+              "num_turns": 2,
+              "duration_s": 9.84,
+              "cost_usd": 0.0486544,
+              "verify": {
+                "task_id": "hex_nut",
+                "passed": true,
+                "mesh_count": 1,
+                "verts": 152,
+                "faces": 86,
+                "nan_verts": 0,
+                "non_manifold_edges": 0,
+                "boundary_edges": 0,
+                "non_manifold_verts": 0,
+                "watertight": true,
+                "components": 1,
+                "bbox_min": [
+                  -1.0,
+                  -0.866025,
+                  -0.4
+                ],
+                "bbox_max": [
+                  1.0,
+                  0.866025,
+                  0.4
+                ],
+                "bbox_err": 2.5e-05,
+                "bbox_tol": 0.082921,
+                "volume": 1.393461,
+                "volume_range": [
+                  1.15,
+                  1.65
+                ],
+                "solid_probes_passed": 4,
+                "solid_probes_failed": 0,
+                "void_probes_passed": 4,
+                "void_probes_failed": 0,
+                "failed_probe_details": [],
+                "input": "C:\\chisel\\bench\\runs\\baseline_sonnet_20261202_221848\\blender-lab__sonnet__hex_nut__a1\\out.blend"
+              }
+            }
+          ]
+        },
+        "subdiv_mug": {
+          "task_id": "subdiv_mug",
+          "category": "subdiv",
+          "passed": true,
+          "passed_attempt": 1,
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "SUCCESS",
+              "error": null,
+              "passed": true,
+              "input_tokens": 6,
+              "output_tokens": 3047,
+              "cache_read_tokens": 35283,
+              "cache_creation_tokens": 9259,
+              "thinking_tokens": 661,
+              "non_cached_tokens": 12312,
+              "total_tokens": 47595,
+              "num_turns": 3,
+              "duration_s": 20.549,
+              "cost_usd": 0.0710463,
+              "verify": {
+                "task_id": "subdiv_mug",
+                "passed": true,
+                "mesh_count": 1,
+                "verts": 5542,
+                "faces": 5374,
+                "nan_verts": 0,
+                "non_manifold_edges": 0,
+                "boundary_edges": 0,
+                "non_manifold_verts": 0,
+                "watertight": true,
+                "components": 1,
+                "bbox_min": [
+                  -0.6,
+                  -0.6,
+                  0.0
+                ],
+                "bbox_max": [
+                  1.05,
+                  0.6,
+                  1.4
+                ],
+                "bbox_err": 0.0,
+                "bbox_tol": 0.08,
+                "volume": 0.689463,
+                "volume_range": [
+                  0.45,
+                  1.05
+                ],
+                "solid_probes_passed": 5,
+                "solid_probes_failed": 0,
+                "void_probes_passed": 4,
+                "void_probes_failed": 0,
+                "failed_probe_details": [],
+                "input": "C:\\chisel\\bench\\runs\\baseline_sonnet_20261202_221848\\blender-lab__sonnet__subdiv_mug__a1\\out.blend"
+              }
+            }
+          ]
+        },
+        "pedestal_bowl": {
+          "task_id": "pedestal_bowl",
+          "category": "subdiv",
+          "passed": true,
+          "passed_attempt": 1,
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "SUCCESS",
+              "error": null,
+              "passed": true,
+              "input_tokens": 6,
+              "output_tokens": 3264,
+              "cache_read_tokens": 37554,
+              "cache_creation_tokens": 9562,
+              "thinking_tokens": 724,
+              "non_cached_tokens": 12832,
+              "total_tokens": 50386,
+              "num_turns": 3,
+              "duration_s": 21.581,
+              "cost_usd": 0.07465539999999998,
+              "verify": {
+                "task_id": "pedestal_bowl",
+                "passed": true,
+                "mesh_count": 1,
+                "verts": 18690,
+                "faces": 18816,
+                "nan_verts": 0,
+                "non_manifold_edges": 0,
+                "boundary_edges": 0,
+                "non_manifold_verts": 0,
+                "watertight": true,
+                "components": 1,
+                "bbox_min": [
+                  -0.999886,
+                  -0.999886,
+                  0.0
+                ],
+                "bbox_max": [
+                  0.999886,
+                  0.999886,
+                  1.3
+                ],
+                "bbox_err": 0.000114,
+                "bbox_tol": 0.093386,
+                "volume": 0.571036,
+                "volume_range": [
+                  0.45,
+                  1.35
+                ],
+                "solid_probes_passed": 4,
+                "solid_probes_failed": 0,
+                "void_probes_passed": 4,
+                "void_probes_failed": 0,
+                "failed_probe_details": [],
+                "input": "C:\\chisel\\bench\\runs\\baseline_sonnet_20261202_221848\\blender-lab__sonnet__pedestal_bowl__a1\\out.blend"
+              }
+            }
+          ]
+        },
+        "arched_bridge": {
+          "task_id": "arched_bridge",
+          "category": "subdiv",
+          "passed": true,
+          "passed_attempt": 1,
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "SUCCESS",
+              "error": null,
+              "passed": true,
+              "input_tokens": 4,
+              "output_tokens": 1327,
+              "cache_read_tokens": 21238,
+              "cache_creation_tokens": 7583,
+              "thinking_tokens": 0,
+              "non_cached_tokens": 8914,
+              "total_tokens": 30152,
+              "num_turns": 2,
+              "duration_s": 9.245,
+              "cost_usd": 0.045733800000000005,
+              "verify": {
+                "task_id": "arched_bridge",
+                "passed": true,
+                "mesh_count": 1,
+                "verts": 146,
+                "faces": 79,
+                "nan_verts": 0,
+                "non_manifold_edges": 0,
+                "boundary_edges": 0,
+                "non_manifold_verts": 0,
+                "watertight": true,
+                "components": 1,
+                "bbox_min": [
+                  -2.0,
+                  -0.6,
+                  0.0
+                ],
+                "bbox_max": [
+                  2.0,
+                  0.6,
+                  1.6
+                ],
+                "bbox_err": 0.0,
+                "bbox_tol": 0.134164,
+                "volume": 5.370278,
+                "volume_range": [
+                  4.8,
+                  5.85
+                ],
+                "solid_probes_passed": 5,
+                "solid_probes_failed": 0,
+                "void_probes_passed": 4,
+                "void_probes_failed": 0,
+                "failed_probe_details": [],
+                "input": "C:\\chisel\\bench\\runs\\baseline_sonnet_20261202_221848\\blender-lab__sonnet__arched_bridge__a1\\out.blend"
+              }
+            }
+          ]
+        },
+        "chess_pawn": {
+          "task_id": "chess_pawn",
+          "category": "subdiv",
+          "passed": true,
+          "passed_attempt": 1,
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "SUCCESS",
+              "error": null,
+              "passed": true,
+              "input_tokens": 4,
+              "output_tokens": 1526,
+              "cache_read_tokens": 21308,
+              "cache_creation_tokens": 7843,
+              "thinking_tokens": 393,
+              "non_cached_tokens": 9373,
+              "total_tokens": 30681,
+              "num_turns": 2,
+              "duration_s": 10.673,
+              "cost_usd": 0.0487708,
+              "verify": {
+                "task_id": "chess_pawn",
+                "passed": true,
+                "mesh_count": 1,
+                "verts": 7170,
+                "faces": 7296,
+                "nan_verts": 0,
+                "non_manifold_edges": 0,
+                "boundary_edges": 0,
+                "non_manifold_verts": 0,
+                "watertight": true,
+                "components": 1,
+                "bbox_min": [
+                  -0.65,
+                  -0.65,
+                  0.0
+                ],
+                "bbox_max": [
+                  0.65,
+                  0.65,
+                  2.4
+                ],
+                "bbox_err": 0.0,
+                "bbox_tol": 0.090697,
+                "volume": 0.97854,
+                "volume_range": [
+                  0.65,
+                  1.25
+                ],
+                "solid_probes_passed": 6,
+                "solid_probes_failed": 0,
+                "void_probes_passed": 5,
+                "void_probes_failed": 0,
+                "failed_probe_details": [],
+                "input": "C:\\chisel\\bench\\runs\\baseline_sonnet_20261202_221848\\blender-lab__sonnet__chess_pawn__a1\\out.blend"
+              }
+            }
+          ]
+        }
+      },
+      "flash": {
+        "flange_plate": {
+          "task_id": "flange_plate",
+          "category": "boolean",
+          "passed": true,
+          "passed_attempt": 1,
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "SUCCESS",
+              "error": null,
+              "passed": true,
+              "input_tokens": 88684,
+              "output_tokens": 13452,
+              "cache_read_tokens": 235114,
+              "cache_creation_tokens": 0,
+              "thinking_tokens": 6626,
+              "non_cached_tokens": 102136,
+              "total_tokens": 337250,
+              "num_turns": 1,
+              "duration_s": 334.73,
+              "cost_usd": null,
+              "verify": {
+                "task_id": "flange_plate",
+                "passed": true,
+                "mesh_count": 1,
+                "verts": 1288,
+                "faces": 1948,
+                "nan_verts": 0,
+                "non_manifold_edges": 0,
+                "boundary_edges": 0,
+                "non_manifold_verts": 0,
+                "watertight": true,
+                "components": 1,
+                "bbox_min": [
+                  -2.0,
+                  -1.0,
+                  -0.2
+                ],
+                "bbox_max": [
+                  2.0,
+                  1.0,
+                  0.2
+                ],
+                "bbox_err": 0.0,
+                "bbox_tol": 0.1347,
+                "volume": 2.571934,
+                "volume_range": [
+                  2.3,
+                  2.85
+                ],
+                "solid_probes_passed": 5,
+                "solid_probes_failed": 0,
+                "void_probes_passed": 5,
+                "void_probes_failed": 0,
+                "failed_probe_details": [],
+                "input": "C:\\chisel\\bench\\runs\\baseline_flash_20261202_221854\\blender-lab__flash__flange_plate__a1\\out.blend"
+              }
+            }
+          ]
+        },
+        "l_bracket": {
+          "task_id": "l_bracket",
+          "category": "boolean",
+          "passed": true,
+          "passed_attempt": 1,
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "SUCCESS",
+              "error": null,
+              "passed": true,
+              "input_tokens": 46255,
+              "output_tokens": 11825,
+              "cache_read_tokens": 210277,
+              "cache_creation_tokens": 0,
+              "thinking_tokens": 5715,
+              "non_cached_tokens": 58080,
+              "total_tokens": 268357,
+              "num_turns": 1,
+              "duration_s": 211.859,
+              "cost_usd": null,
+              "verify": {
+                "task_id": "l_bracket",
+                "passed": true,
+                "mesh_count": 1,
+                "verts": 531,
+                "faces": 1066,
+                "nan_verts": 0,
+                "non_manifold_edges": 0,
+                "boundary_edges": 0,
+                "non_manifold_verts": 0,
+                "watertight": true,
+                "components": 1,
+                "bbox_min": [
+                  -1.0,
+                  -0.5,
+                  -1.0
+                ],
+                "bbox_max": [
+                  1.0,
+                  0.5,
+                  1.0
+                ],
+                "bbox_err": 0.0,
+                "bbox_tol": 0.09,
+                "volume": 1.282983,
+                "volume_range": [
+                  1.15,
+                  1.42
+                ],
+                "solid_probes_passed": 5,
+                "solid_probes_failed": 0,
+                "void_probes_passed": 4,
+                "void_probes_failed": 0,
+                "failed_probe_details": [],
+                "input": "C:\\chisel\\bench\\runs\\baseline_flash_20261202_221854\\blender-lab__flash__l_bracket__a1\\out.blend"
+              }
+            }
+          ]
+        },
+        "pipe_tee": {
+          "task_id": "pipe_tee",
+          "category": "boolean",
+          "passed": true,
+          "passed_attempt": 1,
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "SUCCESS",
+              "error": null,
+              "passed": true,
+              "input_tokens": 54517,
+              "output_tokens": 19930,
+              "cache_read_tokens": 309712,
+              "cache_creation_tokens": 0,
+              "thinking_tokens": 11763,
+              "non_cached_tokens": 74447,
+              "total_tokens": 384159,
+              "num_turns": 1,
+              "duration_s": 349.594,
+              "cost_usd": null,
+              "verify": {
+                "task_id": "pipe_tee",
+                "passed": true,
+                "mesh_count": 1,
+                "verts": 1176,
+                "faces": 1692,
+                "nan_verts": 0,
+                "non_manifold_edges": 0,
+                "boundary_edges": 0,
+                "non_manifold_verts": 0,
+                "watertight": true,
+                "components": 1,
+                "bbox_min": [
+                  -2.0,
+                  -0.6,
+                  -0.6
+                ],
+                "bbox_max": [
+                  2.0,
+                  0.6,
+                  2.0
+                ],
+                "bbox_err": 0.0,
+                "bbox_tol": 0.14758,
+                "volume": 3.131175,
+                "volume_range": [
+                  2.6,
+                  3.8
+                ],
+                "solid_probes_passed": 4,
+                "solid_probes_failed": 0,
+                "void_probes_passed": 6,
+                "void_probes_failed": 0,
+                "failed_probe_details": [],
+                "input": "C:\\chisel\\bench\\runs\\baseline_flash_20261202_221854\\blender-lab__flash__pipe_tee__a1\\out.blend"
+              }
+            }
+          ]
+        },
+        "slotted_block": {
+          "task_id": "slotted_block",
+          "category": "boolean",
+          "passed": true,
+          "passed_attempt": 1,
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "SUCCESS",
+              "error": null,
+              "passed": true,
+              "input_tokens": 32804,
+              "output_tokens": 7829,
+              "cache_read_tokens": 75085,
+              "cache_creation_tokens": 0,
+              "thinking_tokens": 5100,
+              "non_cached_tokens": 40633,
+              "total_tokens": 115718,
+              "num_turns": 1,
+              "duration_s": 130.352,
+              "cost_usd": null,
+              "verify": {
+                "task_id": "slotted_block",
+                "passed": true,
+                "mesh_count": 1,
+                "verts": 144,
+                "faces": 218,
+                "nan_verts": 0,
+                "non_manifold_edges": 0,
+                "boundary_edges": 0,
+                "non_manifold_verts": 0,
+                "watertight": true,
+                "components": 1,
+                "bbox_min": [
+                  -1.5,
+                  -1.0,
+                  -0.6
+                ],
+                "bbox_max": [
+                  1.5,
+                  1.0,
+                  0.6
+                ],
+                "bbox_err": 0.0,
+                "bbox_tol": 0.114,
+                "volume": 5.307932,
+                "volume_range": [
+                  4.8,
+                  5.8
+                ],
+                "solid_probes_passed": 5,
+                "solid_probes_failed": 0,
+                "void_probes_passed": 5,
+                "void_probes_failed": 0,
+                "failed_probe_details": [],
+                "input": "C:\\chisel\\bench\\runs\\baseline_flash_20261202_221854\\blender-lab__flash__slotted_block__a1\\out.blend"
+              }
+            }
+          ]
+        },
+        "stepped_shaft": {
+          "task_id": "stepped_shaft",
+          "category": "assembly",
+          "passed": true,
+          "passed_attempt": 1,
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "SUCCESS",
+              "error": null,
+              "passed": true,
+              "input_tokens": 37785,
+              "output_tokens": 9279,
+              "cache_read_tokens": 106261,
+              "cache_creation_tokens": 0,
+              "thinking_tokens": 6274,
+              "non_cached_tokens": 47064,
+              "total_tokens": 153325,
+              "num_turns": 1,
+              "duration_s": 144.017,
+              "cost_usd": null,
+              "verify": {
+                "task_id": "stepped_shaft",
+                "passed": true,
+                "mesh_count": 1,
+                "verts": 1282,
+                "faces": 1408,
+                "nan_verts": 0,
+                "non_manifold_edges": 0,
+                "boundary_edges": 0,
+                "non_manifold_verts": 0,
+                "watertight": true,
+                "components": 1,
+                "bbox_min": [
+                  -0.9,
+                  -0.9,
+                  0.0
+                ],
+                "bbox_max": [
+                  0.9,
+                  0.9,
+                  3.6
+                ],
+                "bbox_err": 0.0,
+                "bbox_tol": 0.132272,
+                "volume": 3.60039,
+                "volume_range": [
+                  3.2,
+                  4.0
+                ],
+                "solid_probes_passed": 5,
+                "solid_probes_failed": 0,
+                "void_probes_passed": 4,
+                "void_probes_failed": 0,
+                "failed_probe_details": [],
+                "input": "C:\\chisel\\bench\\runs\\baseline_flash_20261202_221854\\blender-lab__flash__stepped_shaft__a1\\out.blend"
+              }
+            }
+          ]
+        },
+        "table_frame": {
+          "task_id": "table_frame",
+          "category": "assembly",
+          "passed": true,
+          "passed_attempt": 1,
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "SUCCESS",
+              "error": null,
+              "passed": true,
+              "input_tokens": 34647,
+              "output_tokens": 8336,
+              "cache_read_tokens": 74619,
+              "cache_creation_tokens": 0,
+              "thinking_tokens": 4863,
+              "non_cached_tokens": 42983,
+              "total_tokens": 117602,
+              "num_turns": 1,
+              "duration_s": 132.476,
+              "cost_usd": null,
+              "verify": {
+                "task_id": "table_frame",
+                "passed": true,
+                "mesh_count": 1,
+                "verts": 88,
+                "faces": 86,
+                "nan_verts": 0,
+                "non_manifold_edges": 0,
+                "boundary_edges": 0,
+                "non_manifold_verts": 0,
+                "watertight": true,
+                "components": 1,
+                "bbox_min": [
+                  -1.2,
+                  -0.7,
+                  0.0
+                ],
+                "bbox_max": [
+                  1.2,
+                  0.7,
+                  1.0
+                ],
+                "bbox_err": 0.0,
+                "bbox_tol": 0.088589,
+                "volume": 0.453888,
+                "volume_range": [
+                  0.4,
+                  0.52
+                ],
+                "solid_probes_passed": 5,
+                "solid_probes_failed": 0,
+                "void_probes_passed": 4,
+                "void_probes_failed": 0,
+                "failed_probe_details": [],
+                "input": "C:\\chisel\\bench\\runs\\baseline_flash_20261202_221854\\blender-lab__flash__table_frame__a1\\out.blend"
+              }
+            }
+          ]
+        },
+        "beveled_enclosure": {
+          "task_id": "beveled_enclosure",
+          "category": "assembly",
+          "passed": true,
+          "passed_attempt": 1,
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "error",
+              "error": "rc=3: [agy] print timeout after 6m0s with turn in progress; returning partial output\nerror: print timeout after 6m0s with the turn still in progress; the response is partial\nAGY_ERROR: {\"short_error\":\"print timeout after 6m0s with the turn still in progress; the response is partial\",\"status\":\"DEADLINE_EXCEEDED\",\"retryable\":false,\"reason\":\"print_timeout\"}",
+              "passed": true,
+              "input_tokens": 42535,
+              "output_tokens": 19721,
+              "cache_read_tokens": 175166,
+              "cache_creation_tokens": 0,
+              "thinking_tokens": 12603,
+              "non_cached_tokens": 62256,
+              "total_tokens": 237422,
+              "num_turns": 1,
+              "duration_s": 350.7,
+              "cost_usd": null,
+              "verify": {
+                "task_id": "beveled_enclosure",
+                "passed": true,
+                "mesh_count": 1,
+                "verts": 40,
+                "faces": 30,
+                "nan_verts": 0,
+                "non_manifold_edges": 0,
+                "boundary_edges": 0,
+                "non_manifold_verts": 0,
+                "watertight": true,
+                "components": 1,
+                "bbox_min": [
+                  -1.2,
+                  -0.8,
+                  0.0
+                ],
+                "bbox_max": [
+                  1.2,
+                  0.8,
+                  1.0
+                ],
+                "bbox_err": 0.0,
+                "bbox_tol": 0.091586,
+                "volume": 1.497,
+                "volume_range": [
+                  0.85,
+                  1.65
+                ],
+                "solid_probes_passed": 5,
+                "solid_probes_failed": 0,
+                "void_probes_passed": 4,
+                "void_probes_failed": 0,
+                "failed_probe_details": [],
+                "input": "C:\\chisel\\bench\\runs\\baseline_flash_20261202_221854\\blender-lab__flash__beveled_enclosure__a1\\out.blend"
+              }
+            }
+          ]
+        },
+        "hex_nut": {
+          "task_id": "hex_nut",
+          "category": "assembly",
+          "passed": true,
+          "passed_attempt": 3,
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "error",
+              "error": "rc=3: [agy] print timeout after 6m0s with turn in progress; returning partial output\nerror: print timeout after 6m0s with the turn still in progress; the response is partial\nAGY_ERROR: {\"short_error\":\"print timeout after 6m0s with the turn still in progress; the response is partial\",\"status\":\"DEADLINE_EXCEEDED\",\"retryable\":false,\"reason\":\"print_timeout\"}",
+              "passed": false,
+              "input_tokens": 33738,
+              "output_tokens": 19526,
+              "cache_read_tokens": 159978,
+              "cache_creation_tokens": 0,
+              "thinking_tokens": 13955,
+              "non_cached_tokens": 53264,
+              "total_tokens": 213242,
+              "num_turns": 1,
+              "duration_s": 340.842,
+              "cost_usd": null,
+              "verify": {
+                "task_id": "hex_nut",
+                "passed": false,
+                "mesh_count": 0,
+                "verts": 0,
+                "faces": 0,
+                "nan_verts": 0,
+                "non_manifold_edges": 0,
+                "boundary_edges": 0,
+                "non_manifold_verts": 0,
+                "watertight": false,
+                "components": 0,
+                "bbox_min": null,
+                "bbox_max": null,
+                "bbox_err": null,
+                "bbox_tol": 0.082921,
+                "volume": 0.0,
+                "volume_range": [
+                  1.15,
+                  1.65
+                ],
+                "solid_probes_passed": 0,
+                "solid_probes_failed": 4,
+                "void_probes_passed": 4,
+                "void_probes_failed": 0,
+                "failed_probe_details": [
+                  {
+                    "kind": "solid",
+                    "point": [
+                      0.7,
+                      0.0,
+                      0.0
+                    ],
+                    "inside_votes": 0
+                  },
+                  {
+                    "kind": "solid",
+                    "point": [
+                      -0.7,
+                      0.0,
+                      0.0
+                    ],
+                    "inside_votes": 0
+                  },
+                  {
+                    "kind": "solid",
+                    "point": [
+                      0.0,
+                      0.68,
+                      0.0
+                    ],
+                    "inside_votes": 0
+                  },
+                  {
+                    "kind": "solid",
+                    "point": [
+                      0.0,
+                      -0.68,
+                      0.0
+                    ],
+                    "inside_votes": 0
+                  }
+                ],
+                "input": "C:\\chisel\\bench\\runs\\baseline_flash_20261202_221854\\blender-lab__flash__hex_nut__a1\\out.blend"
+              }
+            },
+            {
+              "attempt": 2,
+              "status": "error",
+              "error": "rc=3: [agy] print timeout after 6m0s with turn in progress; returning partial output\nerror: print timeout after 6m0s with the turn still in progress; the response is partial\nAGY_ERROR: {\"short_error\":\"print timeout after 6m0s with the turn still in progress; the response is partial\",\"status\":\"DEADLINE_EXCEEDED\",\"retryable\":false,\"reason\":\"print_timeout\"}",
+              "passed": false,
+              "input_tokens": 40010,
+              "output_tokens": 15908,
+              "cache_read_tokens": 135959,
+              "cache_creation_tokens": 0,
+              "thinking_tokens": 11567,
+              "non_cached_tokens": 55918,
+              "total_tokens": 191877,
+              "num_turns": 1,
+              "duration_s": 296.082,
+              "cost_usd": null,
+              "verify": {
+                "task_id": "hex_nut",
+                "passed": false,
+                "mesh_count": 0,
+                "verts": 0,
+                "faces": 0,
+                "nan_verts": 0,
+                "non_manifold_edges": 0,
+                "boundary_edges": 0,
+                "non_manifold_verts": 0,
+                "watertight": false,
+                "components": 0,
+                "bbox_min": null,
+                "bbox_max": null,
+                "bbox_err": null,
+                "bbox_tol": 0.082921,
+                "volume": 0.0,
+                "volume_range": [
+                  1.15,
+                  1.65
+                ],
+                "solid_probes_passed": 0,
+                "solid_probes_failed": 4,
+                "void_probes_passed": 4,
+                "void_probes_failed": 0,
+                "failed_probe_details": [
+                  {
+                    "kind": "solid",
+                    "point": [
+                      0.7,
+                      0.0,
+                      0.0
+                    ],
+                    "inside_votes": 0
+                  },
+                  {
+                    "kind": "solid",
+                    "point": [
+                      -0.7,
+                      0.0,
+                      0.0
+                    ],
+                    "inside_votes": 0
+                  },
+                  {
+                    "kind": "solid",
+                    "point": [
+                      0.0,
+                      0.68,
+                      0.0
+                    ],
+                    "inside_votes": 0
+                  },
+                  {
+                    "kind": "solid",
+                    "point": [
+                      0.0,
+                      -0.68,
+                      0.0
+                    ],
+                    "inside_votes": 0
+                  }
+                ],
+                "input": "C:\\chisel\\bench\\runs\\baseline_flash_20261202_221854\\blender-lab__flash__hex_nut__a2\\out.blend"
+              }
+            },
+            {
+              "attempt": 3,
+              "status": "SUCCESS",
+              "error": null,
+              "passed": true,
+              "input_tokens": 54701,
+              "output_tokens": 17524,
+              "cache_read_tokens": 321351,
+              "cache_creation_tokens": 0,
+              "thinking_tokens": 10809,
+              "non_cached_tokens": 72225,
+              "total_tokens": 393576,
+              "num_turns": 1,
+              "duration_s": 356.691,
+              "cost_usd": null,
+              "verify": {
+                "task_id": "hex_nut",
+                "passed": true,
+                "mesh_count": 1,
+                "verts": 216,
+                "faces": 318,
+                "nan_verts": 0,
+                "non_manifold_edges": 0,
+                "boundary_edges": 0,
+                "non_manifold_verts": 0,
+                "watertight": true,
+                "components": 1,
+                "bbox_min": [
+                  -1.0,
+                  -0.866025,
+                  -0.4
+                ],
+                "bbox_max": [
+                  1.0,
+                  0.866025,
+                  0.4
+                ],
+                "bbox_err": 2.5e-05,
+                "bbox_tol": 0.082921,
+                "volume": 1.3929,
+                "volume_range": [
+                  1.15,
+                  1.65
+                ],
+                "solid_probes_passed": 4,
+                "solid_probes_failed": 0,
+                "void_probes_passed": 4,
+                "void_probes_failed": 0,
+                "failed_probe_details": [],
+                "input": "C:\\chisel\\bench\\runs\\baseline_flash_20261202_221854\\blender-lab__flash__hex_nut__a3\\out.blend"
+              }
+            }
+          ]
+        },
+        "subdiv_mug": {
+          "task_id": "subdiv_mug",
+          "category": "subdiv",
+          "passed": false,
+          "passed_attempt": null,
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "error",
+              "error": "rc=3: [agy] print timeout after 6m0s with turn in progress; returning partial output\nerror: print timeout after 6m0s with the turn still in progress; the response is partial\nAGY_ERROR: {\"short_error\":\"print timeout after 6m0s with the turn still in progress; the response is partial\",\"status\":\"DEADLINE_EXCEEDED\",\"retryable\":false,\"reason\":\"print_timeout\"}",
+              "passed": false,
+              "input_tokens": 26091,
+              "output_tokens": 607,
+              "cache_read_tokens": 20494,
+              "cache_creation_tokens": 0,
+              "thinking_tokens": 504,
+              "non_cached_tokens": 26698,
+              "total_tokens": 47192,
+              "num_turns": 1,
+              "duration_s": 19.101,
+              "cost_usd": null,
+              "verify": {
+                "task_id": "subdiv_mug",
+                "passed": false,
+                "mesh_count": 0,
+                "verts": 0,
+                "faces": 0,
+                "nan_verts": 0,
+                "non_manifold_edges": 0,
+                "boundary_edges": 0,
+                "non_manifold_verts": 0,
+                "watertight": false,
+                "components": 0,
+                "bbox_min": null,
+                "bbox_max": null,
+                "bbox_err": null,
+                "bbox_tol": 0.08,
+                "volume": 0.0,
+                "volume_range": [
+                  0.45,
+                  1.05
+                ],
+                "solid_probes_passed": 0,
+                "solid_probes_failed": 5,
+                "void_probes_passed": 4,
+                "void_probes_failed": 0,
+                "failed_probe_details": [
+                  {
+                    "kind": "solid",
+                    "point": [
+                      0.0,
+                      0.0,
+                      0.07
+                    ],
+                    "inside_votes": 0
+                  },
+                  {
+                    "kind": "solid",
+                    "point": [
+                      -0.54,
+                      0.0,
+                      0.7
+                    ],
+                    "inside_votes": 0
+                  },
+                  {
+                    "kind": "solid",
+                    "point": [
+                      0.0,
+                      0.54,
+                      0.7
+                    ],
+                    "inside_votes": 0
+                  },
+                  {
+                    "kind": "solid",
+                    "point": [
+                      0.0,
+                      -0.54,
+                      0.7
+                    ],
+                    "inside_votes": 0
+                  },
+                  {
+                    "kind": "solid",
+                    "point": [
+                      0.97,
+                      0.0,
+                      0.7
+                    ],
+                    "inside_votes": 0
+                  }
+                ],
+                "input": "C:\\chisel\\bench\\runs\\baseline_flash_20261202_221854\\blender-lab__flash__subdiv_mug__a1\\out.blend"
+              }
+            },
+            {
+              "attempt": 2,
+              "status": "error",
+              "error": "rc=3: [agy] print timeout after 6m0s with turn in progress; returning partial output\nerror: print timeout after 6m0s with the turn still in progress; the response is partial\nAGY_ERROR: {\"short_error\":\"print timeout after 6m0s with the turn still in progress; the response is partial\",\"status\":\"DEADLINE_EXCEEDED\",\"retryable\":false,\"reason\":\"print_timeout\"}",
+              "passed": false,
+              "input_tokens": 26347,
+              "output_tokens": 4755,
+              "cache_read_tokens": 20498,
+              "cache_creation_tokens": 0,
+              "thinking_tokens": 4621,
+              "non_cached_tokens": 31102,
+              "total_tokens": 51600,
+              "num_turns": 1,
+              "duration_s": 79.693,
+              "cost_usd": null,
+              "verify": {
+                "task_id": "subdiv_mug",
+                "passed": false,
+                "mesh_count": 0,
+                "verts": 0,
+                "faces": 0,
+                "nan_verts": 0,
+                "non_manifold_edges": 0,
+                "boundary_edges": 0,
+                "non_manifold_verts": 0,
+                "watertight": false,
+                "components": 0,
+                "bbox_min": null,
+                "bbox_max": null,
+                "bbox_err": null,
+                "bbox_tol": 0.08,
+                "volume": 0.0,
+                "volume_range": [
+                  0.45,
+                  1.05
+                ],
+                "solid_probes_passed": 0,
+                "solid_probes_failed": 5,
+                "void_probes_passed": 4,
+                "void_probes_failed": 0,
+                "failed_probe_details": [
+                  {
+                    "kind": "solid",
+                    "point": [
+                      0.0,
+                      0.0,
+                      0.07
+                    ],
+                    "inside_votes": 0
+                  },
+                  {
+                    "kind": "solid",
+                    "point": [
+                      -0.54,
+                      0.0,
+                      0.7
+                    ],
+                    "inside_votes": 0
+                  },
+                  {
+                    "kind": "solid",
+                    "point": [
+                      0.0,
+                      0.54,
+                      0.7
+                    ],
+                    "inside_votes": 0
+                  },
+                  {
+                    "kind": "solid",
+                    "point": [
+                      0.0,
+                      -0.54,
+                      0.7
+                    ],
+                    "inside_votes": 0
+                  },
+                  {
+                    "kind": "solid",
+                    "point": [
+                      0.97,
+                      0.0,
+                      0.7
+                    ],
+                    "inside_votes": 0
+                  }
+                ],
+                "input": "C:\\chisel\\bench\\runs\\baseline_flash_20261202_221854\\blender-lab__flash__subdiv_mug__a2\\out.blend"
+              }
+            },
+            {
+              "attempt": 3,
+              "status": "error",
+              "error": "rc=3: [agy] print timeout after 6m0s with turn in progress; returning partial output\nerror: print timeout after 6m0s with the turn still in progress; the response is partial\nAGY_ERROR: {\"short_error\":\"print timeout after 6m0s with the turn still in progress; the response is partial\",\"status\":\"DEADLINE_EXCEEDED\",\"retryable\":false,\"reason\":\"print_timeout\"}",
+              "passed": false,
+              "input_tokens": 22547,
+              "output_tokens": 622,
+              "cache_read_tokens": 0,
+              "cache_creation_tokens": 0,
+              "thinking_tokens": 512,
+              "non_cached_tokens": 23169,
+              "total_tokens": 23169,
+              "num_turns": 1,
+              "duration_s": 14.422,
+              "cost_usd": null,
+              "verify": {
+                "task_id": "subdiv_mug",
+                "passed": false,
+                "mesh_count": 0,
+                "verts": 0,
+                "faces": 0,
+                "nan_verts": 0,
+                "non_manifold_edges": 0,
+                "boundary_edges": 0,
+                "non_manifold_verts": 0,
+                "watertight": false,
+                "components": 0,
+                "bbox_min": null,
+                "bbox_max": null,
+                "bbox_err": null,
+                "bbox_tol": 0.08,
+                "volume": 0.0,
+                "volume_range": [
+                  0.45,
+                  1.05
+                ],
+                "solid_probes_passed": 0,
+                "solid_probes_failed": 5,
+                "void_probes_passed": 4,
+                "void_probes_failed": 0,
+                "failed_probe_details": [
+                  {
+                    "kind": "solid",
+                    "point": [
+                      0.0,
+                      0.0,
+                      0.07
+                    ],
+                    "inside_votes": 0
+                  },
+                  {
+                    "kind": "solid",
+                    "point": [
+                      -0.54,
+                      0.0,
+                      0.7
+                    ],
+                    "inside_votes": 0
+                  },
+                  {
+                    "kind": "solid",
+                    "point": [
+                      0.0,
+                      0.54,
+                      0.7
+                    ],
+                    "inside_votes": 0
+                  },
+                  {
+                    "kind": "solid",
+                    "point": [
+                      0.0,
+                      -0.54,
+                      0.7
+                    ],
+                    "inside_votes": 0
+                  },
+                  {
+                    "kind": "solid",
+                    "point": [
+                      0.97,
+                      0.0,
+                      0.7
+                    ],
+                    "inside_votes": 0
+                  }
+                ],
+                "input": "C:\\chisel\\bench\\runs\\baseline_flash_20261202_221854\\blender-lab__flash__subdiv_mug__a3\\out.blend"
+              }
+            }
+          ]
+        },
+        "pedestal_bowl": {
+          "task_id": "pedestal_bowl",
+          "category": "subdiv",
+          "passed": false,
+          "passed_attempt": null,
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "error",
+              "error": "rc=3: [agy] print timeout after 6m0s with turn in progress; returning partial output\nerror: print timeout after 6m0s with the turn still in progress; the response is partial\nAGY_ERROR: {\"short_error\":\"print timeout after 6m0s with the turn still in progress; the response is partial\",\"status\":\"DEADLINE_EXCEEDED\",\"retryable\":false,\"reason\":\"print_timeout\"}",
+              "passed": false,
+              "input_tokens": 22558,
+              "output_tokens": 775,
+              "cache_read_tokens": 0,
+              "cache_creation_tokens": 0,
+              "thinking_tokens": 659,
+              "non_cached_tokens": 23333,
+              "total_tokens": 23333,
+              "num_turns": 1,
+              "duration_s": 20.655,
+              "cost_usd": null,
+              "verify": {
+                "task_id": "pedestal_bowl",
+                "passed": false,
+                "mesh_count": 0,
+                "verts": 0,
+                "faces": 0,
+                "nan_verts": 0,
+                "non_manifold_edges": 0,
+                "boundary_edges": 0,
+                "non_manifold_verts": 0,
+                "watertight": false,
+                "components": 0,
+                "bbox_min": null,
+                "bbox_max": null,
+                "bbox_err": null,
+                "bbox_tol": 0.093386,
+                "volume": 0.0,
+                "volume_range": [
+                  0.45,
+                  1.35
+                ],
+                "solid_probes_passed": 0,
+                "solid_probes_failed": 4,
+                "void_probes_passed": 4,
+                "void_probes_failed": 0,
+                "failed_probe_details": [
+                  {
+                    "kind": "solid",
+                    "point": [
+                      0.0,
+                      0.0,
+                      0.075
+                    ],
+                    "inside_votes": 0
+                  },
+                  {
+                    "kind": "solid",
+                    "point": [
+                      0.4,
+                      0.0,
+                      0.075
+                    ],
+                    "inside_votes": 0
+                  },
+                  {
+                    "kind": "solid",
+                    "point": [
+                      0.0,
+                      0.0,
+                      0.38
+                    ],
+                    "inside_votes": 0
+                  },
+                  {
+                    "kind": "solid",
+                    "point": [
+                      0.0,
+                      0.0,
+                      0.64
+                    ],
+                    "inside_votes": 0
+                  }
+                ],
+                "input": "C:\\chisel\\bench\\runs\\baseline_flash_20261202_221854\\blender-lab__flash__pedestal_bowl__a1\\out.blend"
+              }
+            },
+            {
+              "attempt": 2,
+              "status": "error",
+              "error": "rc=3: [agy] print timeout after 6m0s with turn in progress; returning partial output\nerror: print timeout after 6m0s with the turn still in progress; the response is partial\nAGY_ERROR: {\"short_error\":\"print timeout after 6m0s with the turn still in progress; the response is partial\",\"status\":\"DEADLINE_EXCEEDED\",\"retryable\":false,\"reason\":\"print_timeout\"}",
+              "passed": false,
+              "input_tokens": 22552,
+              "output_tokens": 827,
+              "cache_read_tokens": 0,
+              "cache_creation_tokens": 0,
+              "thinking_tokens": 717,
+              "non_cached_tokens": 23379,
+              "total_tokens": 23379,
+              "num_turns": 1,
+              "duration_s": 16.368,
+              "cost_usd": null,
+              "verify": {
+                "task_id": "pedestal_bowl",
+                "passed": false,
+                "mesh_count": 0,
+                "verts": 0,
+                "faces": 0,
+                "nan_verts": 0,
+                "non_manifold_edges": 0,
+                "boundary_edges": 0,
+                "non_manifold_verts": 0,
+                "watertight": false,
+                "components": 0,
+                "bbox_min": null,
+                "bbox_max": null,
+                "bbox_err": null,
+                "bbox_tol": 0.093386,
+                "volume": 0.0,
+                "volume_range": [
+                  0.45,
+                  1.35
+                ],
+                "solid_probes_passed": 0,
+                "solid_probes_failed": 4,
+                "void_probes_passed": 4,
+                "void_probes_failed": 0,
+                "failed_probe_details": [
+                  {
+                    "kind": "solid",
+                    "point": [
+                      0.0,
+                      0.0,
+                      0.075
+                    ],
+                    "inside_votes": 0
+                  },
+                  {
+                    "kind": "solid",
+                    "point": [
+                      0.4,
+                      0.0,
+                      0.075
+                    ],
+                    "inside_votes": 0
+                  },
+                  {
+                    "kind": "solid",
+                    "point": [
+                      0.0,
+                      0.0,
+                      0.38
+                    ],
+                    "inside_votes": 0
+                  },
+                  {
+                    "kind": "solid",
+                    "point": [
+                      0.0,
+                      0.0,
+                      0.64
+                    ],
+                    "inside_votes": 0
+                  }
+                ],
+                "input": "C:\\chisel\\bench\\runs\\baseline_flash_20261202_221854\\blender-lab__flash__pedestal_bowl__a2\\out.blend"
+              }
+            },
+            {
+              "attempt": 3,
+              "status": "error",
+              "error": "rc=3: [agy] print timeout after 6m0s with turn in progress; returning partial output\nerror: print timeout after 6m0s with the turn still in progress; the response is partial\nAGY_ERROR: {\"short_error\":\"print timeout after 6m0s with the turn still in progress; the response is partial\",\"status\":\"DEADLINE_EXCEEDED\",\"retryable\":false,\"reason\":\"print_timeout\"}",
+              "passed": false,
+              "input_tokens": 22555,
+              "output_tokens": 425,
+              "cache_read_tokens": 0,
+              "cache_creation_tokens": 0,
+              "thinking_tokens": 384,
+              "non_cached_tokens": 22980,
+              "total_tokens": 22980,
+              "num_turns": 1,
+              "duration_s": 10.378,
+              "cost_usd": null,
+              "verify": {
+                "task_id": "pedestal_bowl",
+                "passed": false,
+                "mesh_count": 0,
+                "verts": 0,
+                "faces": 0,
+                "nan_verts": 0,
+                "non_manifold_edges": 0,
+                "boundary_edges": 0,
+                "non_manifold_verts": 0,
+                "watertight": false,
+                "components": 0,
+                "bbox_min": null,
+                "bbox_max": null,
+                "bbox_err": null,
+                "bbox_tol": 0.093386,
+                "volume": 0.0,
+                "volume_range": [
+                  0.45,
+                  1.35
+                ],
+                "solid_probes_passed": 0,
+                "solid_probes_failed": 4,
+                "void_probes_passed": 4,
+                "void_probes_failed": 0,
+                "failed_probe_details": [
+                  {
+                    "kind": "solid",
+                    "point": [
+                      0.0,
+                      0.0,
+                      0.075
+                    ],
+                    "inside_votes": 0
+                  },
+                  {
+                    "kind": "solid",
+                    "point": [
+                      0.4,
+                      0.0,
+                      0.075
+                    ],
+                    "inside_votes": 0
+                  },
+                  {
+                    "kind": "solid",
+                    "point": [
+                      0.0,
+                      0.0,
+                      0.38
+                    ],
+                    "inside_votes": 0
+                  },
+                  {
+                    "kind": "solid",
+                    "point": [
+                      0.0,
+                      0.0,
+                      0.64
+                    ],
+                    "inside_votes": 0
+                  }
+                ],
+                "input": "C:\\chisel\\bench\\runs\\baseline_flash_20261202_221854\\blender-lab__flash__pedestal_bowl__a3\\out.blend"
+              }
+            }
+          ]
+        },
+        "arched_bridge": {
+          "task_id": "arched_bridge",
+          "category": "subdiv",
+          "passed": true,
+          "passed_attempt": 1,
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "error",
+              "error": "rc=3: [agy] print timeout after 6m0s with turn in progress; returning partial output\nerror: print timeout after 6m0s with the turn still in progress; the response is partial\nAGY_ERROR: {\"short_error\":\"print timeout after 6m0s with the turn still in progress; the response is partial\",\"status\":\"DEADLINE_EXCEEDED\",\"retryable\":false,\"reason\":\"print_timeout\"}",
+              "passed": true,
+              "input_tokens": 62713,
+              "output_tokens": 21620,
+              "cache_read_tokens": 391387,
+              "cache_creation_tokens": 0,
+              "thinking_tokens": 13008,
+              "non_cached_tokens": 84333,
+              "total_tokens": 475720,
+              "num_turns": 1,
+              "duration_s": 359.672,
+              "cost_usd": null,
+              "verify": {
+                "task_id": "arched_bridge",
+                "passed": true,
+                "mesh_count": 1,
+                "verts": 146,
+                "faces": 205,
+                "nan_verts": 0,
+                "non_manifold_edges": 0,
+                "boundary_edges": 0,
+                "non_manifold_verts": 0,
+                "watertight": true,
+                "components": 1,
+                "bbox_min": [
+                  -2.0,
+                  -0.6,
+                  0.0
+                ],
+                "bbox_max": [
+                  2.0,
+                  0.6,
+                  1.6
+                ],
+                "bbox_err": 0.0,
+                "bbox_tol": 0.134164,
+                "volume": 5.370278,
+                "volume_range": [
+                  4.8,
+                  5.85
+                ],
+                "solid_probes_passed": 5,
+                "solid_probes_failed": 0,
+                "void_probes_passed": 4,
+                "void_probes_failed": 0,
+                "failed_probe_details": [],
+                "input": "C:\\chisel\\bench\\runs\\baseline_flash_20261202_221854\\blender-lab__flash__arched_bridge__a1\\out.blend"
+              }
+            }
+          ]
+        },
+        "chess_pawn": {
+          "task_id": "chess_pawn",
+          "category": "subdiv",
+          "passed": true,
+          "passed_attempt": 1,
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "SUCCESS",
+              "error": null,
+              "passed": true,
+              "input_tokens": 41358,
+              "output_tokens": 20380,
+              "cache_read_tokens": 259076,
+              "cache_creation_tokens": 0,
+              "thinking_tokens": 15458,
+              "non_cached_tokens": 61738,
+              "total_tokens": 320814,
+              "num_turns": 1,
+              "duration_s": 314.508,
+              "cost_usd": null,
+              "verify": {
+                "task_id": "chess_pawn",
+                "passed": true,
+                "mesh_count": 1,
+                "verts": 13442,
+                "faces": 13568,
+                "nan_verts": 0,
+                "non_manifold_edges": 0,
+                "boundary_edges": 0,
+                "non_manifold_verts": 0,
+                "watertight": true,
+                "components": 1,
+                "bbox_min": [
+                  -0.65,
+                  -0.65,
+                  0.0
+                ],
+                "bbox_max": [
+                  0.65,
+                  0.65,
+                  2.4
+                ],
+                "bbox_err": 0.0,
+                "bbox_tol": 0.090697,
+                "volume": 0.978596,
+                "volume_range": [
+                  0.65,
+                  1.25
+                ],
+                "solid_probes_passed": 6,
+                "solid_probes_failed": 0,
+                "void_probes_passed": 5,
+                "void_probes_failed": 0,
+                "failed_probe_details": [],
+                "input": "C:\\chisel\\bench\\runs\\baseline_flash_20261202_221854\\blender-lab__flash__chess_pawn__a1\\out.blend"
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "summary": {
+    "frugal": {
+      "sonnet": {
+        "tasks_total": 12,
+        "tasks_passed_attempt_1": 12,
+        "tasks_passed_any": 12,
+        "pass_at_1": 1.0,
+        "pass_at_3": 1.0,
+        "attempt1_tokens_mean": 30650.2,
+        "attempt1_tokens_median": 24163.0,
+        "attempt1_non_cached_mean": 9842.9,
+        "attempt1_output_mean": 2224.8,
+        "total_tokens_sum": 367803,
+        "non_cached_tokens_sum": 118115,
+        "output_tokens_sum": 26698,
+        "total_duration_s": 204.728,
+        "total_cost_usd": 0.657449
+      },
+      "flash": {
+        "tasks_total": 12,
+        "tasks_passed_attempt_1": 8,
+        "tasks_passed_any": 10,
+        "pass_at_1": 0.6667,
+        "pass_at_3": 0.8333,
+        "attempt1_tokens_mean": 261967.7,
+        "attempt1_tokens_median": 271012.5,
+        "attempt1_non_cached_mean": 60635.9,
+        "attempt1_output_mean": 13306.8,
+        "total_tokens_sum": 4493689,
+        "non_cached_tokens_sum": 1091253,
+        "output_tokens_sum": 229806,
+        "total_duration_s": 4168.294,
+        "total_cost_usd": null
+      }
+    },
+    "blender-lab": {
+      "sonnet": {
+        "tasks_total": 12,
+        "tasks_passed_attempt_1": 12,
+        "tasks_passed_any": 12,
+        "pass_at_1": 1.0,
+        "pass_at_3": 1.0,
+        "attempt1_tokens_mean": 33723.8,
+        "attempt1_tokens_median": 30606.0,
+        "attempt1_non_cached_mean": 9935.4,
+        "attempt1_output_mean": 1816.9,
+        "total_tokens_sum": 404686,
+        "non_cached_tokens_sum": 119225,
+        "output_tokens_sum": 21803,
+        "total_duration_s": 147.766,
+        "total_cost_usd": 0.63616
+      },
+      "flash": {
+        "tasks_total": 12,
+        "tasks_passed_attempt_1": 9,
+        "tasks_passed_any": 10,
+        "pass_at_1": 0.75,
+        "pass_at_3": 0.8333,
+        "attempt1_tokens_mean": 224511.2,
+        "attempt1_tokens_median": 225332.0,
+        "attempt1_non_cached_mean": 56413.8,
+        "attempt1_output_mean": 12773.3,
+        "total_tokens_sum": 3400715,
+        "non_cached_tokens_sum": 905738,
+        "output_tokens_sum": 193341,
+        "total_duration_s": 3482.14,
+        "total_cost_usd": null
+      }
+    }
+  }
+}

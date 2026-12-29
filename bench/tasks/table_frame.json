@@ -1,0 +1,27 @@
+{
+  "id": "table_frame",
+  "category": "assembly",
+  "prompt": "Create a single watertight manifold table frame mesh in Z-up meters. Join a rectangular tabletop covering X in [-1.2, 1.2], Y in [-0.7, 0.7], Z in [0.88, 1.0] with 4 square legs of cross-section 0.12 x 0.12 spanning Z in [0, 0.88] centered at (+-1.04, +-0.54).",
+  "units": "meters",
+  "up_axis": "Z",
+  "expected_bbox": [
+    [-1.2, -0.7, 0.0],
+    [1.2, 0.7, 1.0]
+  ],
+  "volume_range": [0.40, 0.52],
+  "require_watertight": true,
+  "require_single_component": true,
+  "solid_probes": [
+    [0.0, 0.0, 0.94],
+    [1.04, 0.54, 0.44],
+    [-1.04, 0.54, 0.44],
+    [1.04, -0.54, 0.44],
+    [-1.04, -0.54, 0.44]
+  ],
+  "void_probes": [
+    [0.0, 0.0, 0.44],
+    [0.5, 0.0, 0.44],
+    [0.0, 0.4, 0.44],
+    [1.04, 0.0, 0.44]
+  ]
+}

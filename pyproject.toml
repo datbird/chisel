@@ -1,0 +1,34 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "chisel-mcp"
+version = "0.3.0"
+description = "Lean Blender modeling tools for AI agents, over MCP"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT AND GPL-3.0-or-later"
+license-files = ["LICENSE", "addon/chisel/LICENSE"]
+dependencies = ["mcp>=1.0"]
+keywords = ["blender", "mcp", "3d", "modeling", "ai"]
+
+[project.urls]
+Homepage = "https://github.com/datbird/chisel"
+Issues = "https://github.com/datbird/chisel/issues"
+
+[project.optional-dependencies]
+scan = ["numpy>=1.24", "pillow>=10.1", "pycolmap>=4.0"]
+
+[project.scripts]
+chisel-mcp = "chisel_mcp.server:main"
+chisel-scan = "chisel_scan.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/chisel_mcp", "src/chisel_scan"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"addon/chisel" = "chisel_mcp/_addon/chisel"
+
+[tool.hatch.build.targets.sdist]
+include = ["src", "addon", "README.md", "LICENSE"]

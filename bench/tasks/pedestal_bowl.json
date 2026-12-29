@@ -1,0 +1,26 @@
+{
+  "id": "pedestal_bowl",
+  "category": "subdiv",
+  "prompt": "Create a single watertight manifold rotationally symmetric smooth pedestal bowl mesh in Z-up meters spanning Z in [0, 1.3]. Include a foot of radius 0.55 over Z in [0, 0.15], a stem of radius 0.22 over Z in [0.15, 0.60], and a flared hollow bowl over Z in [0.60, 1.30] tapering from outer radius 0.35 to 1.0 with wall thickness about 0.10 and inner cavity bottom at Z=0.70.",
+  "units": "meters",
+  "up_axis": "Z",
+  "expected_bbox": [
+    [-1.0, -1.0, 0.0],
+    [1.0, 1.0, 1.3]
+  ],
+  "volume_range": [0.45, 1.35],
+  "require_watertight": true,
+  "require_single_component": true,
+  "solid_probes": [
+    [0.0, 0.0, 0.075],
+    [0.4, 0.0, 0.075],
+    [0.0, 0.0, 0.38],
+    [0.0, 0.0, 0.64]
+  ],
+  "void_probes": [
+    [0.0, 0.0, 1.0],
+    [0.0, 0.0, 1.2],
+    [0.65, 0.0, 0.38],
+    [0.85, 0.0, 0.08]
+  ]
+}

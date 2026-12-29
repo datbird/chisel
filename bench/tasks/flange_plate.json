@@ -1,0 +1,28 @@
+{
+  "id": "flange_plate",
+  "category": "boolean",
+  "prompt": "Create a single watertight manifold flange plate mesh in Z-up meters. Start with a box of size 4.0 x 2.0 x 0.4 centered at the origin (X in [-2, 2], Y in [-1, 1], Z in [-0.2, 0.2]). Cut a centered Z-axis through-hole of radius 0.5 at (0, 0). Cut 4 bolt Z-axis through-holes of radius 0.25 at (1.4, 0.5), (-1.4, 0.5), (1.4, -0.5), and (-1.4, -0.5).",
+  "units": "meters",
+  "up_axis": "Z",
+  "expected_bbox": [
+    [-2.0, -1.0, -0.2],
+    [2.0, 1.0, 0.2]
+  ],
+  "volume_range": [2.30, 2.85],
+  "require_watertight": true,
+  "require_single_component": true,
+  "solid_probes": [
+    [0.8, 0.0, 0.0],
+    [-0.8, 0.0, 0.0],
+    [0.0, 0.8, 0.0],
+    [1.8, 0.8, 0.0],
+    [-1.8, -0.8, 0.0]
+  ],
+  "void_probes": [
+    [0.0, 0.0, 0.0],
+    [1.4, 0.5, 0.0],
+    [-1.4, 0.5, 0.0],
+    [1.4, -0.5, 0.0],
+    [-1.4, -0.5, 0.0]
+  ]
+}

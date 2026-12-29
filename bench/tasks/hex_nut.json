@@ -1,0 +1,26 @@
+{
+  "id": "hex_nut",
+  "category": "assembly",
+  "prompt": "Create a single watertight manifold hex nut mesh in Z-up meters. Start with a regular 6-sided prism of circumradius R=1.0 (vertices at k*60 deg, spanning X in [-1, 1] and Y in [-0.866, 0.866]) and height 0.8 (Z in [-0.4, 0.4]). Chamfer the 6 top outer rim edges and 6 bottom outer rim edges with width 0.1 and 1 segment. Cut a centered Z-axis through-bore of radius 0.5.",
+  "units": "meters",
+  "up_axis": "Z",
+  "expected_bbox": [
+    [-1.0, -0.866, -0.4],
+    [1.0, 0.866, 0.4]
+  ],
+  "volume_range": [1.15, 1.65],
+  "require_watertight": true,
+  "require_single_component": true,
+  "solid_probes": [
+    [0.7, 0.0, 0.0],
+    [-0.7, 0.0, 0.0],
+    [0.0, 0.68, 0.0],
+    [0.0, -0.68, 0.0]
+  ],
+  "void_probes": [
+    [0.0, 0.0, 0.0],
+    [0.0, 0.0, 0.25],
+    [0.95, 0.75, 0.0],
+    [0.99, 0.0, 0.39]
+  ]
+}

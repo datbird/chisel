@@ -1,0 +1,27 @@
+{
+  "id": "stepped_shaft",
+  "category": "assembly",
+  "prompt": "Create a single watertight manifold stepped shaft mesh in Z-up meters, centered at X=0, Y=0, formed by 5 stacked Z-axis cylinders: (1) radius 0.9 from Z=0 to Z=0.4, (2) radius 0.5 from Z=0.4 to Z=1.6, (3) radius 0.75 from Z=1.6 to Z=2.2, (4) radius 0.4 from Z=2.2 to Z=3.2, and (5) radius 0.25 from Z=3.2 to Z=3.6.",
+  "units": "meters",
+  "up_axis": "Z",
+  "expected_bbox": [
+    [-0.9, -0.9, 0.0],
+    [0.9, 0.9, 3.6]
+  ],
+  "volume_range": [3.20, 4.00],
+  "require_watertight": true,
+  "require_single_component": true,
+  "solid_probes": [
+    [0.7, 0.0, 0.2],
+    [0.0, 0.3, 1.0],
+    [0.6, 0.0, 1.9],
+    [0.0, 0.25, 2.7],
+    [0.0, 0.0, 3.4]
+  ],
+  "void_probes": [
+    [0.7, 0.0, 1.0],
+    [0.85, 0.0, 1.9],
+    [0.6, 0.0, 2.7],
+    [0.5, 0.0, 3.4]
+  ]
+}

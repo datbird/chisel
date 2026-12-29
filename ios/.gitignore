@@ -1,0 +1,6 @@
+*.xcodeproj/
+ChiselCapture/App/Info.plist
+DerivedData/
+build/
+.DS_Store
+__pycache__/
