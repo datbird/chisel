@@ -29,7 +29,8 @@ take about 30 minutes; `-m "not slow"` skips them.
 
 ## How good is it
 
-Measured on synthetic rooms with known truth. No real capture has been tried yet.
+Measured on synthetic rooms with known truth. One real iPhone LiDAR room has been solved (2026-12-30): its walls
+agree with the phone's own depth data within 5 cm. Nobody checked it with a tape measure. RoomPlan took a wall TV for a window.
 
 | Input | Walls and height | Boxes (center) |
 | --- | --- | --- |

@@ -90,7 +90,8 @@ def check(path, demo):
                 last = p["t"]
                 t = p["transform"]
                 need(len(t) == 16 and all(math.isfinite(v) for v in t), "bad transform")
-                need([t[3], t[7], t[11], t[15]] == [0, 0, 0, 1], "transform is not column major")
+                need(all(abs(a - b) < 1e-5 for a, b in zip((t[3], t[7], t[11], t[15]), (0, 0, 0, 1))),
+                     "transform is not column major")    # ARKit rounds the 1 to 0.9999999
                 cols = [t[0:3], t[4:7], t[8:11]]
                 for a in range(3):
                     for b in range(3):

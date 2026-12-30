@@ -40,6 +40,14 @@ def _inside(point, polygon):
     return hit
 
 
+def _floor_rect(floor, M):
+    """Corners of the whole scanned floor. The outline stops at the walls, so in an open-plan room it
+    leaves out the part with no wall around it, while `dimensions` covers everything."""
+    w, d = (floor.get("dimensions") or [0, 0])[:2]
+    local = np.array([[x * w / 2, y * d / 2, 0, 1] for x, y in ((-1, -1), (-1, 1), (1, 1), (1, -1))])
+    return (local @ (place.ARKIT_TO_BLENDER @ M).T)[:, :2]
+
+
 def _ev(item):
     conf = _name(item.get("confidence"), "medium")
     # the scanner measured it; the error is Apple's typical one until depth confirms it
@@ -59,13 +67,14 @@ def parse(room):
     top = max(f[0][2] + w["dimensions"][1] / 2 for f, w in zip(frames, walls))
     centroid = np.mean([f[0] for f in frames], axis=0)
 
-    polygon = None
+    polygon = floor_ring = None
     for fl in room.get("floors") or []:
         corners = fl.get("polygonCorners") or []
         if len(corners) >= 3:
             M = np.asarray(fl["transform"], float).reshape(4, 4).T
             p = np.c_[np.asarray(corners, float)[:, :3], np.ones(len(corners))]
             polygon = (p @ (place.ARKIT_TO_BLENDER @ M).T)[:, :2]
+            floor_ring = np.r_[polygon, _floor_rect(fl, M)]
             break
 
     objects, by_id, ring = [], {}, []
@@ -102,7 +111,7 @@ def parse(room):
 
     angle = max((o for o in objects if o["kind"] == "wall"), key=lambda o: o["size"][0])["rot_z"]
     A = geom.rot_z(angle)[:2, :2]
-    ext = (polygon if polygon is not None else np.array(ring)) @ A
+    ext = (floor_ring if floor_ring is not None else np.array(ring)) @ A
     lo, hi = ext.min(0), ext.max(0)
     mid = A @ ((lo + hi) / 2)
     size = hi - lo

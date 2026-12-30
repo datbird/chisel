@@ -59,6 +59,23 @@ def test_roomplan_alone_says_its_error_is_unchecked(tmp_path, capsys):
     assert json.loads((tmp_path / "out/status.json").read_text())["state"] == "done"
 
 
+def test_open_plan_floor_covers_the_part_without_walls(tmp_path, capsys):
+    """As a real iPhone wrote it: the outline stops at the walls, `dimensions` covers the whole floor."""
+    data = roomplan(Room(**ROOMS["plain"]))
+    data["floors"] = [{
+        "transform": [1, 0, 0, 0, 0, 0, -1, 0, 0, 1, 0, 0, 0, 0, 0, 1],
+        "dimensions": [12, 10, 0],
+        "polygonCorners": [[-1, -5, 0], [-1, 5, 0], [6, 5, 0], [6, -5, 0]],
+    }]
+    (tmp_path / "room.json").write_text(json.dumps(data))
+    code, _ = run(capsys, "solve", tmp_path / "room.json", "-o", tmp_path / "out")
+    assert code == 0
+    doc = json.loads((tmp_path / "out/place.json").read_text())
+    for o in doc["objects"]:
+        if o["kind"] in ("floor", "ceiling"):
+            assert np.allclose(sorted(o["size"][:2]), [10, 12]) and np.allclose(o["center"][:2], 0, atol=1e-6)
+
+
 @ffmpeg
 def test_capture_roomplan_with_depth_becomes_measured(tmp_path, capsys):
     room = Room(**ROOMS["plain"])
