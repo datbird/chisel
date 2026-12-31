@@ -64,6 +64,25 @@ def scale_place(place, s):
             row[3] = round(row[3] * s, 6)
 
 
+def square_up(place):
+    """Turn the place so its longest wall runs along x or y. Returns the 3x3 turn, or None if there is no wall."""
+    walls = [o for o in place["objects"] if o["kind"] == "wall"]
+    if not walls:
+        return None
+    deg = -((max(walls, key=lambda o: o["size"][0])["rot_z"] + 45) % 90 - 45)
+    place["turned"] = round(deg, 4)
+    a = np.radians(deg)
+    R = np.array([[np.cos(a), -np.sin(a), 0], [np.sin(a), np.cos(a), 0], [0, 0, 1.0]])
+    for o in place["objects"]:
+        o["center"] = np.round(R @ o["center"], 4).tolist()
+        o["rot_z"] = round((o["rot_z"] + deg + 180) % 360 - 180, 3)
+    T = np.eye(4)
+    T[:3, :3] = R
+    for c in place["cameras"]:
+        c["matrix"] = np.round(T @ np.array(c["matrix"]), 6).tolist()
+    return R
+
+
 def write(out, place):
     path = Path(out) / "place.json"
     path.write_text(json.dumps(place, indent=1))

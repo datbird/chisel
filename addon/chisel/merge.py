@@ -9,6 +9,7 @@ from typing import Any
 
 import bpy
 
+from .compat import set_materials
 from .edits import EditTracker, comparable, describe, read_baseline
 from .records import Names, copy_modifiers, diff_record, record_scene, save_modifiers
 
@@ -183,9 +184,7 @@ class _Carrier:
                     slot.material = mat
         if "materials" in channels and obj.type == "MESH":
             mats = [s.material for s in theirs.material_slots]
-            obj.data.materials.clear()
-            for mat in mats:
-                obj.data.materials.append(mat)
+            set_materials(obj.data, mats)
         if channels & {"materials", "look", *_DATA_CHANNELS}:
             self._use_materials(obj, edited)
         if "look" in channels:

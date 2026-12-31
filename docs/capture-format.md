@@ -50,6 +50,7 @@ ARKit to Blender is `(x, y, z) -> (x, -z, y)`. File paths are relative to `place
         "intrinsics": [fx, fy, cx, cy], "width": 1920, "height": 1440,
         "exposure": 0.008, "iso": 200, "image": "frames/000000.jpg"}],
      "points": "points.ply",
+     "turned": 16.25,
      "model": "model.usdz",
      "warnings": ["sizes are relative: no known size was given"]}
 
@@ -61,3 +62,5 @@ ARKit to Blender is `(x, y, z) -> (x, -z, y)`. File paths are relative to `place
   - `estimated`: worked out from one view or a partial fit. `err_cm` when known.
   - `guessed`: never seen, filled in.
 - With `scale.known` false, `err_cm` is in hundredths of a scene unit, and a warning says so.
+- `turned` is how many degrees the solver turned the scan about Z, so that the longest wall runs along x or y.
+- `scan/` beside the place file holds the whole scan for the `?scan` tools (see `docs/scan.md`).

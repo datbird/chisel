@@ -151,7 +151,7 @@ def op_col(ctx: BatchContext, shape_or_name: Any, name: str | None = None) -> Sh
 
 
 def op_instance(ctx: BatchContext, shape: Any, name: str | None = None) -> Shape:
-    """Create a linked duplicate sharing the source object's datablock."""
+    """Copy an object. The copy shares the source's mesh until one of the two is edited or moved."""
     src_shape = _resolve_shape(ctx, shape)
     src_obj = src_shape.ensure_linked()
     if name is not None:

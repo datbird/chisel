@@ -43,7 +43,7 @@ from .vision import (
     stitch_contact_sheet,
 )
 
-VERSION = "0.3.1"
+VERSION = "0.3.2"
 _VALID_VIEWS = ("iso", "front", "top", "right", "back", "left", "camera")
 _VALID_CAPTURE_MODES = ("single", "sheet4", "sheet6", "frames", "compare")
 
@@ -394,6 +394,8 @@ class Engine:
                         objs_by_name=visible_objs,
                         depsgraph=depsgraph,
                     )
+                    # what already overlapped before this batch was reported then
+                    overlaps = [p for p in overlaps if p[0] in changed_by_name or p[1] in changed_by_name]
 
                 elapsed_ms = (time.perf_counter() - t0) * 1000.0
                 all_warnings = (
@@ -680,9 +682,19 @@ class Engine:
         engine: str = "auto",
         target: str | None = None,
     ) -> dict[str, Any]:
+        from .modules import scan
+
+        if scan.is_view(view):
+            with preserve_user_state(force_object_mode=True):
+                return scan.capture(
+                    self.config, view, size, target, overlay, _output_png_path(self.output_dir, filename)
+                )
         at_frame: int | None = None
+        at_view: str | None = None
         if view.startswith("camera@") and view[7:].isdigit():
             view, at_frame = "camera", int(view[7:])
+        elif re.fullmatch(r"camera@v\d+", view):
+            view, at_view, at_frame = "camera", view[7:], scan.view_frame(view[7:])
         if view not in _VALID_VIEWS:
             raise ValueError(f"view must be one of {_VALID_VIEWS}")
         mode_lower = mode.lower().strip()
@@ -694,6 +706,8 @@ class Engine:
         if isinstance(size, bool) or not isinstance(size, (int, float)):
             raise ValueError("size must be a number")
         clamped_size = max(64, min(1024, int(size)))
+        # in a compare, target is a part of the video frame
+        crop = target if mode_lower == "compare" and at_frame is not None else None
         ref = self.workflow.refs.get(view) if mode_lower == "compare" else None
         if mode_lower == "compare" and ref is None and (
             view != "camera" or bpy.context.scene.camera is None
@@ -733,6 +747,8 @@ class Engine:
         try:
             if at_frame is not None:
                 scene.frame_set(at_frame)
+            if crop is not None and scan.folder(scene) is not None:
+                target = None
             mesh_objs = [o for o in scene.objects if o.type == "MESH" and o.visible_get()]
             isolate_names: set[str] | None = None
             if target:
@@ -794,11 +810,24 @@ class Engine:
             if mode_lower == "compare":
                 from .modules.realplace import compare_photo
 
-                scale = clamped_size / max(render.resolution_x, render.resolution_y)
-                w = max(16, round(render.resolution_x * scale))
-                h = max(16, round(render.resolution_y * scale))
-                pw, ph, photo, photo_frame = compare_photo(scene, w, h)
-                scene.frame_set(photo_frame)
+                photo_path = path.with_name(f".photo_{uuid.uuid4().hex[:8]}.png")
+                temp_tile_paths.append(photo_path)
+                exact = scan.compare_camera(
+                    self.config, scene, at_view or scene.frame_current, clamped_size, crop, photo_path
+                ) if at_frame is not None else None
+                if exact is not None:
+                    temp_cam_obj, temp_cam_data, info = exact
+                    scene.camera = temp_cam_obj
+                    photo_frame = info["frame"]
+                    w, h = info["width"], info["height"]
+                    pw, ph, photo = load_image_rgba_bytes(photo_path)
+                    bpy.context.view_layer.update()
+                else:
+                    scale = clamped_size / max(render.resolution_x, render.resolution_y)
+                    w = max(16, round(render.resolution_x * scale))
+                    h = max(16, round(render.resolution_y * scale))
+                    pw, ph, photo, photo_frame = compare_photo(scene, w, h)
+                    scene.frame_set(photo_frame)
                 if temp_light_obj is not None:
                     # a sun cannot reach into a closed room, so light it from the camera
                     bpy.data.objects.remove(temp_light_obj, do_unlink=True)

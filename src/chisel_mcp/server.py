@@ -187,7 +187,7 @@ def capture(
     overlay: str = "none",
     engine: str = "auto",
     target: str | None = None,
-) -> Image:
+):
     """Render PNG (sheet4/sheet6/frames/compare; wire/xray/clip/labels/clay/sil; cycles/eevee; target obj*)."""
     client = Client()
     params: dict[str, object] = {
@@ -204,7 +204,8 @@ def capture(
     if target:
         params["target"] = target
     result = client.call("capture", params)
-    return Image(path=str(client.image_path(result["file"])))
+    image = Image(path=str(client.image_path(result["file"])))
+    return [image, result["say"]] if result.get("say") else image
 
 
 @mcp.tool()

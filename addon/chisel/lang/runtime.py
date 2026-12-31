@@ -103,6 +103,12 @@ def _is_identity_matrix(mat: Matrix, tol: float = 1e-6) -> bool:
     return True
 
 
+def own_mesh(obj: bpy.types.Object) -> None:
+    """Give an object its own mesh before an edit, so that copies which share it stay as they are."""
+    if obj.data.users > 1:
+        obj.data = obj.data.copy()
+
+
 def bake_world_transform(obj: bpy.types.Object) -> None:
     """Bake object world transform into mesh vertices and reset matrix_world to identity."""
     if obj.type != "MESH" or obj.data is None:
@@ -110,6 +116,7 @@ def bake_world_transform(obj: bpy.types.Object) -> None:
     mw = obj.matrix_world.copy()
     if _is_identity_matrix(mw):
         return
+    own_mesh(obj)
     bm = bmesh.new()
     try:
         bm.from_mesh(obj.data)
@@ -239,7 +246,10 @@ class Shape:
                 bake_world_transform(self._obj)
             return self._obj
         if self._cached_mesh is None:
-            raise GeometryError(f"object '{self._cached_name}' was deleted and has no cached mesh")
+            raise GeometryError(
+                f"object '{self._cached_name}' was deleted. b = a | at(..) moves a and does not copy it, "
+                "so both names are one object. For a copy use b = a | instance() | at(..)"
+            )
         new_mesh = self._cached_mesh.copy()
         new_obj = bpy.data.objects.new(self._cached_name, new_mesh)
         target_col = (
@@ -495,6 +505,7 @@ def replace_mesh_from_bmesh(ctx: BatchContext, shape: Shape, bm: bmesh.types.BMe
     obj = shape.ensure_linked()
     if obj.type != "MESH" or obj.data is None:
         raise GeometryError(f"object '{obj.name}' is not a MESH")
+    own_mesh(obj)
     bm.normal_update()
     bm.to_mesh(obj.data)
     obj.data.update()

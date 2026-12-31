@@ -5,7 +5,7 @@ from pathlib import Path
 
 import numpy as np
 
-from . import color, geom, io3d, known, place, roomplan, sfm, video
+from . import color, geom, io3d, known, look, place, roomplan, sfm, video
 from .capture import Capture
 from .fit import find_levels, fit_room
 
@@ -320,6 +320,7 @@ def solve(source, out, note=lambda step, pct: None, known_sizes=(), marks=None, 
     out.mkdir(parents=True, exist_ok=True)
     knowns = [known.parse(k) for k in known_sizes]
     ext = source.suffix.lower()
+    cap = None
     if marks:
         if ext not in VIDEO_EXT:
             raise ValueError("--marks needs a video input")
@@ -352,6 +353,13 @@ def solve(source, out, note=lambda step, pct: None, known_sizes=(), marks=None, 
         doc = solve_video(source, out, note, max_frames, knowns)
     else:
         raise ValueError(f"unsupported input type {ext!r} (USDZ and GLB are imported in Blender)")
+    if "model" not in doc:                       # a photogrammetry model keeps the capture's own axes
+        turn = place.square_up(doc)
+        if turn is not None and "points" in doc:
+            p, _, c = io3d.read(out / doc["points"])
+            io3d.write_ply(out / doc["points"], p @ turn.T, c)
+    note("keeping the scan", 85)
+    look.keep(doc, out, cap, source if ext in VIDEO_EXT else None, note)
     note("writing", 95)
     shutil.rmtree(out / "work", ignore_errors=True)
     shutil.rmtree(out / "capture", ignore_errors=True)

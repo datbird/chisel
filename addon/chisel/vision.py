@@ -11,6 +11,8 @@ from typing import Any
 import bpy
 from mathutils import Vector
 
+from .compat import set_materials
+
 try:
     import numpy as np
 except ImportError:  # pragma: no cover - Blender always ships numpy
@@ -261,7 +263,7 @@ def apply_diagnostic_overlay(
     cleanups: list[tuple[Any, Any]] = []
     mesh_objs = [o for o in scene.objects if o.type == "MESH" and o.visible_get()]
 
-    if mode == "wireframe":
+    if mode in ("wire", "wireframe"):
         for obj in mesh_objs:
             mod = obj.modifiers.new(name="_ChiselWireDiag", type="WIREFRAME")
             mod.thickness = 0.008
@@ -287,8 +289,7 @@ def apply_diagnostic_overlay(
         cleanups.append(("remove_mat", mat))
         for obj in mesh_objs:
             saved = list(obj.data.materials)
-            obj.data.materials.clear()
-            obj.data.materials.append(mat)
+            set_materials(obj.data, [mat] * max(1, len(saved)))
             cleanups.append(("restore_mats", (obj, saved)))
     elif mode == "clip":
         # Add a Y-plane boolean half-section cutter so interior cavities are visible.
@@ -379,8 +380,7 @@ def apply_diagnostic_overlay(
             cleanups.append(("remove_mat", mat))
             for obj in active_meshes:
                 saved = list(obj.data.materials)
-                obj.data.materials.clear()
-                obj.data.materials.append(mat)
+                set_materials(obj.data, [mat] * max(1, len(saved)))
                 cleanups.append(("restore_mats", (obj, saved)))
 
             w = bpy.data.worlds.new("_ChiselClayWorld")
@@ -422,8 +422,7 @@ def apply_diagnostic_overlay(
             cleanups.append(("remove_mat", mat))
             for obj in active_meshes:
                 saved = list(obj.data.materials)
-                obj.data.materials.clear()
-                obj.data.materials.append(mat)
+                set_materials(obj.data, [mat] * max(1, len(saved)))
                 cleanups.append(("restore_mats", (obj, saved)))
 
             w = bpy.data.worlds.new("_ChiselSilWorld")
@@ -462,9 +461,7 @@ def revert_diagnostic_overlay(cleanups: list[tuple[Any, Any]]) -> None:
             elif kind == "restore_mats":
                 obj, saved = payload
                 if obj.name in bpy.data.objects and obj.data is not None:
-                    obj.data.materials.clear()
-                    for m in saved:
-                        obj.data.materials.append(m)
+                    set_materials(obj.data, saved)
             elif kind == "remove_mat":
                 if payload.name in bpy.data.materials:
                     bpy.data.materials.remove(payload)

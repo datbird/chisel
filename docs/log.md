@@ -129,3 +129,13 @@ All six models passed their own gates and exported a GLB and a .blend. Same prom
 ## 2026-12-30 - 0.3.1: first real room
 - A real iPhone LiDAR capture was solved. RoomPlan's floor outline stops at the walls, so in an open-plan room the floor and ceiling missed the part without walls. They now cover the whole scanned floor.
 - Asset and 3D generation calls respect Blender's Allow Online Access setting. A worker on the same computer still works offline. The background Blender runs in online mode, because factory settings are offline.
+
+## 2026-12-31 - 0.3.2: detail from a scan
+- A solved place now keeps the whole scan (video, every camera position, depth, a colored LiDAR cloud) in `scan/`. Before, an agent could see only the few frames the solver had picked, at small size.
+- New `?scan` tools. Look: any frame with zoom, a wall, floor or ceiling as one flat photo with a ruler, LiDAR views, exact compare on any frame. Every picture has a name, and spots are given as its pixels. Measure: `scan_point`, `scan_box`, `scan_find`. Build: `scan_paint` colors an object from the video, `scan_mat` generates clean textures (wood, planks, weave, knit, plush, carpet, leather, plaster, stone, concrete, metal, paper) in the colors of the video, or repeats a pattern from it. `scan_cutout` cuts out flat things. Find everything: `scan_item`, `scan_check`.
+- Solved rooms are turned so the longest wall runs along x or y (`turned` in the place file). The ceiling goes where the depth saw it, not at RoomPlan's wall tops.
+- **Bug found and fixed:** copies made with `instance()` shared one mesh, so moving or changing one moved them all.
+- **Bug found and fixed:** the clay, silhouette and x-ray previews forgot which part of an object had which material, so an object with several materials came back in one color and was then reported as edited by the user.
+- `join` puts many parts together as one object without cutting, `scatter` spreads small things over a surface, `plant` grows a fir, a houseplant or grass (`?parts`). An agent had tried to unite 67 branches with exact booleans and hit the 3 minute limit.
+- Proof: a fresh Sonnet with only the Chisel tools and a solved iPhone scan built 181 separate objects of the TV wall, window wall and ceiling in about 20 minutes, with no hints.
+- Overlap warnings only name objects the batch changed.

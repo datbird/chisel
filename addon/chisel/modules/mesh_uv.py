@@ -342,21 +342,8 @@ def op_uv_seams(
         bm.free()
 
 
-def op_uv_unwrap(
-    ctx: BatchContext,
-    shape: Shape,
-    angle: float = 66.0,
-    margin: float = 0.02,
-    method: str = "smart",
-) -> Shape:
-    """Ensure a UV layer exists and unwrap all faces using smart projection or seam unwrap."""
-    require_flag(ctx.config, "module_mesh_uv", "uv_unwrap")
-    obj = _require_mesh_obj(shape, "uv_unwrap")
-
-    method_l = str(method).lower().strip()
-    if method_l not in ("smart", "unwrap"):
-        raise ValueError(f"method must be 'smart' or 'unwrap', got {method!r}")
-
+def unwrap(obj: Any, method_l: str = "smart", angle: float = 66.0, margin: float = 0.02) -> None:
+    """Give an object a fresh UV map without touching its shape or place."""
     if len(obj.data.uv_layers) == 0:
         obj.data.uv_layers.new(name="UVMap")
 
@@ -392,6 +379,23 @@ def op_uv_unwrap(
                     bpy.ops.object.mode_set(mode="OBJECT")
         obj.data.update()
 
+
+def op_uv_unwrap(
+    ctx: BatchContext,
+    shape: Shape,
+    angle: float = 66.0,
+    margin: float = 0.02,
+    method: str = "smart",
+) -> Shape:
+    """Ensure a UV layer exists and unwrap all faces using smart projection or seam unwrap."""
+    require_flag(ctx.config, "module_mesh_uv", "uv_unwrap")
+    obj = _require_mesh_obj(shape, "uv_unwrap")
+
+    method_l = str(method).lower().strip()
+    if method_l not in ("smart", "unwrap"):
+        raise ValueError(f"method must be 'smart' or 'unwrap', got {method!r}")
+
+    unwrap(obj, method_l, float(angle), float(margin))
     ctx.record_note(
         f"uv_unwrap '{obj.name}': method={method_l} layers={len(obj.data.uv_layers)}"
     )

@@ -79,7 +79,8 @@ def test_subspecs_on_demand():
     assert "enabled modules: scene" in listing
     for topic in MODULE_SPECS:
         txt = subspec_text(topic, lean)
-        assert len(txt) < 600
+        # the scan tools are a whole trade of their own; one page read once beats five short ones
+        assert len(txt) < (3200 if topic == "scan" else 700 if topic == "parts" else 600), topic
     with pytest.raises(ValueError, match="unknown spec topic"):
         subspec_text("nonexistent", lean)
 

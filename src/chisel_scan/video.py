@@ -31,8 +31,18 @@ def _decode(path, autorotate):
         + ["-i", str(path)]
 
 
+_SHARP = {}
+
+
 def sharpness(path, info, autorotate=True):
-    """Variance of the Laplacian per frame."""
+    """Variance of the Laplacian per frame. Decodes the whole video, so the answer is kept."""
+    key = (str(path), autorotate)
+    if key not in _SHARP:
+        _SHARP[key] = _sharpness(path, info, autorotate)
+    return _SHARP[key]
+
+
+def _sharpness(path, info, autorotate):
     w, h = info["width"], info["height"]
     if autorotate and abs(info["rotation"]) % 180 == 90:
         w, h = h, w

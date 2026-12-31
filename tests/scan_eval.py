@@ -32,8 +32,22 @@ def moved(doc, R, t):
     return out
 
 
+def unturned(doc):
+    """Undo the turn that lines the walls up with x and y, to compare with the room as it was made."""
+    a = -np.radians(doc.get("turned", 0))
+    R = np.array([[np.cos(a), -np.sin(a), 0], [np.sin(a), np.cos(a), 0], [0, 0, 1.0]])
+    walls = [o["rot_z"] for o in doc["objects"] if o["kind"] == "wall"]
+    assert not walls or min(abs((w + 45) % 90 - 45) for w in walls) < 0.01, "no wall runs along x or y"
+    doc = dict(doc, objects=moved(doc, R, np.zeros(3)), cameras=[dict(c) for c in doc["cameras"]])
+    for c in doc["cameras"]:
+        M = np.array(c["matrix"])
+        M[:3] = R @ M[:3]
+        c["matrix"] = M.tolist()
+    return doc
+
+
 def evaluate(path, room, poses, register=False):
-    doc = json.loads(Path(path).read_text())
+    doc = unturned(json.loads(Path(path).read_text()))
     R, t = (align(doc, room, poses) if register and doc["cameras"] else (np.eye(3), np.zeros(3)))
     objects = moved(doc, R, t)
     walls = synth.match_walls(room, objects)

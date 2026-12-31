@@ -11,7 +11,7 @@ pytest.importorskip("PIL")
 
 from chisel_scan import io3d, place  # noqa: E402
 from chisel_scan.cli import main  # noqa: E402
-from scan_eval import evaluate  # noqa: E402
+from scan_eval import evaluate, unturned  # noqa: E402
 from scan_package import BOX_COLORS, SURFACE_COLORS, capture, roomplan  # noqa: E402
 from scan_synth import ROOMS, Room, match_boxes, match_walls  # noqa: E402
 
@@ -50,6 +50,7 @@ def test_roomplan_alone_says_its_error_is_unchecked(tmp_path, capsys):
     for o in doc["objects"]:
         if o["evidence"]["level"] == "measured":
             assert "not checked" in o["evidence"]["reason"] and o["evidence"]["err_cm"] >= 2, o
+    doc = unturned(doc)
     for w in match_walls(room, doc["objects"]):
         assert w[0] < 0.002 and w[1] < 0.002
     for b in match_boxes(room, doc["objects"]):
@@ -87,7 +88,7 @@ def test_capture_roomplan_with_depth_becomes_measured(tmp_path, capsys):
     walls = [o for o in doc["objects"] if o["kind"] == "wall"]
     assert all(o["evidence"]["level"] == "measured" and o["evidence"]["err_cm"] < 2 for o in walls)
     assert 18 <= line["cameras"] <= 20
-    c = doc["cameras"][3]
+    c = unturned(doc)["cameras"][3]
     assert np.allclose(c["matrix"], cams[c["frame"]], atol=1e-4)
 
 
@@ -170,7 +171,7 @@ def test_cloud_and_mesh_files(tmp_path, capsys, kind):
     assert abs(top["center"][2] - 0.025 - room.h) < 0.04
     assert sum(o["kind"] == "box" for o in doc["objects"]) == len(room.boxes)
     if kind != "obj":      # the obj mesh is Y up, so its plan is turned relative to the truth
-        assert max(w[0] for w in match_walls(room, doc["objects"])) < 0.04
+        assert max(w[0] for w in match_walls(room, unturned(doc)["objects"])) < 0.04
     else:
         lengths = sorted(o["size"][0] for o in doc["objects"] if o["kind"] == "wall")
         assert np.allclose(lengths, sorted([room.w, room.w, room.d, room.d]), atol=0.08)

@@ -38,12 +38,29 @@ def parser():
     g.add_argument("--frames", required=True, help="comma separated frame numbers")
     g.add_argument("-o", "--out", required=True)
     g.add_argument("--stored", action="store_true", help="ignore the rotation tag (for --known on a capture package)")
+    k = sub.add_parser("ask", help="answer one JSON request (from stdin) about a solved place's scan")
+    k.add_argument("place", help="the folder with place.json")
     return p
+
+
+def ask(folder):
+    from . import look
+    try:
+        result, code = {"ok": True, **look.ask(folder, json.loads(sys.stdin.read()))}, 0
+    except Exception as e:                       # the add-on needs the reason in one line
+        known = isinstance(e, (ValueError, RuntimeError, OSError))
+        result, code = {"ok": False, "error": str(e) if known else f"{type(e).__name__}: {e}"}, 1
+        if not known:
+            traceback.print_exc()
+    print(json.dumps(result, separators=(",", ":")))
+    return code
 
 
 def main(argv=None):
     a = parser().parse_args(argv)
     _limit_cpus()
+    if a.command == "ask":
+        return ask(a.place)
     out = Path(a.out)
     step = ["starting", 0]
 

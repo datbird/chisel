@@ -26,7 +26,7 @@ Chisel goes online only for asset libraries or 3D generation that you turn on. I
 
 To work live in your own Blender window, also install the add-on:
 
-1. In Blender, open Edit > Preferences > Get Extensions, open the menu at the top right, and choose Install from Disk. Pick `chisel-0.3.1.zip` from the [releases page](https://github.com/datbird/chisel/releases).
+1. In Blender, open Edit > Preferences > Get Extensions, open the menu at the top right, and choose Install from Disk. Pick `chisel-0.3.2.zip` from the [releases page](https://github.com/datbird/chisel/releases).
 2. In the 3D view press N, open the Chisel tab, and click Start Bridge.
 
 Optional: copy `integrations/claude/chisel` to `~/.claude/skills/` for Claude Code, or add `integrations/agy/chisel.md` to your Antigravity rules.
@@ -63,6 +63,8 @@ Very large surfaces come out coarse, and the export names them. Only materials b
 Chisel rebuilds a real room as clean, editable boxes from a LiDAR scan, a phone video, or a package from the Chisel iPhone app (`ios/ChiselCapture`). It needs the solver:
 
     pip install 'chisel-mcp[scan]'    # also needs ffmpeg
+
+The scan stays with the room, so an agent can go back to it for detail: zoom into any frame, see a wall as one flat photo with a ruler, measure a spot, color an object from the video, give it a clean wood, cloth or leather texture in the colors the video shows, and list what is not built yet (`eval('?scan')`).
 
 See `docs/scan.md` for use and accuracy, and `docs/capture-format.md` for the file formats. A LiDAR scan is far better than video, which gives walls well and furniture only roughly. Trees, terrain, water, glass and crowds fit badly. A video with nothing of known size in it gives only relative sizes.
 

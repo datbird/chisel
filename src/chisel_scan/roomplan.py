@@ -148,6 +148,12 @@ def verify(objects, points, reach=0.1):
             off = q[m, 1] + h[1]
         elif o["kind"] in ("floor", "ceiling"):
             s = 1 if o["kind"] == "floor" else -1
+            if s < 0:                                   # RoomPlan has no ceiling, so put it where depth saw one
+                over = q[(np.abs(q[:, :2]) < h[:2] - 0.05).all(1) & (np.abs(q[:, 2] + h[2]) < 0.25), 2] + h[2]
+                if len(over) > 300:
+                    lift = float(np.median(over))
+                    o["center"][2] = round(o["center"][2] + lift, 4)
+                    q = q - [0, 0, lift]
             m = (np.abs(q[:, :2]) < h[:2] - 0.05).all(1) & (np.abs(q[:, 2] - s * h[2]) < reach)
             off = q[m, 2] - s * h[2]
         else:

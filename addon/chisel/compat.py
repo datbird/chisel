@@ -200,3 +200,15 @@ def require_online(url: str) -> None:
         f"online access is off in Blender, so '{host}' was not contacted; the user can turn on "
         "Preferences > System > Allow Online Access"
     )
+
+
+def set_materials(mesh: Any, mats: list[Any]) -> None:
+    """Replace a mesh's materials. clear() also forgets which face uses which slot, so put that back."""
+    index = [0] * len(mesh.polygons)
+    mesh.polygons.foreach_get("material_index", index)
+    mesh.materials.clear()
+    for mat in mats:
+        mesh.materials.append(mat)
+    if any(index):
+        mesh.polygons.foreach_set("material_index", index)
+        mesh.update()

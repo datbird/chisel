@@ -6,7 +6,7 @@ cd "$(dirname "$0")/.."
 dir="${BLENDER_DIR:-$HOME/.cache/blender-test}"
 logs="$(mktemp -d)"
 suites=("$@")
-[[ ${#suites[@]} -gt 0 ]] || suites=(phase1 phase2_3 phase4 v2 edits place details bake)
+[[ ${#suites[@]} -gt 0 ]] || suites=(phase1 phase2_3 phase4 v2 edits place scan parts details bake)
 pids=(); names=()
 for bin in "$dir"/*/blender; do
   v="$(basename "$(dirname "$bin")")"

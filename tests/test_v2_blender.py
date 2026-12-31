@@ -52,7 +52,7 @@ def test_phase1_efficiency_and_perception(tmp: Path) -> None:
 
     # Ping reports profile and toggles
     p = eng.ping()
-    _assert(p["profile"] == "lean" and p["version"] == "0.3.1", f"bad ping: {p}")
+    _assert(p["profile"] == "lean" and p["version"] == "0.3.2", f"bad ping: {p}")
 
     # Scratch variable _cutter does not survive into scene; boolean with pre-applied materials must not crash depsgraph
     res = eng.eval(
@@ -190,7 +190,9 @@ def test_phase3_scene_and_modifiers(tmp: Path) -> None:
     _assert(r1["ok"], f"phase3 failed: {r1}")
     hero_obj = bpy.data.objects["hero"]
     _assert(len(hero_obj.modifiers) >= 2, f"expected live modifiers: {[m.name for m in hero_obj.modifiers]}")
-    _assert(bpy.data.objects["hero_copy"].data is hero_obj.data, "instance should share mesh datablock")
+    # hero was dropped onto the floor after the copy was made, and the copy must stay where it was
+    copy_z = [(bpy.data.objects["hero_copy"].matrix_world @ v.co).z for v in bpy.data.objects["hero_copy"].data.vertices]
+    _assert(abs((min(copy_z) + max(copy_z)) / 2 - 2) < 1e-3, f"the copy moved with hero: {min(copy_z)}..{max(copy_z)}")
     _assert("HeroCol" in bpy.data.collections and "hero" in bpy.data.collections["HeroCol"].objects, "col failed")
     _assert("_Chisel_Pins" in bpy.data.collections, "pin collection missing")
 
