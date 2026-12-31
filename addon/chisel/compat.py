@@ -5,6 +5,7 @@ from __future__ import annotations
 from contextlib import contextmanager
 from dataclasses import dataclass
 from typing import Any, Iterator
+from urllib.parse import urlsplit
 
 import bpy
 
@@ -188,3 +189,14 @@ def preserve_user_state(*, force_object_mode: bool = False) -> Iterator[UserStat
         yield guard
     finally:
         guard.restore()
+
+
+def require_online(url: str) -> None:
+    """Respect Blender's "Allow Online Access" preference. A worker on this computer is not the internet."""
+    host = (urlsplit(url).hostname or "").lower()
+    if host in ("localhost", "127.0.0.1", "::1") or bpy.app.online_access:
+        return
+    raise PermissionError(
+        f"online access is off in Blender, so '{host}' was not contacted; the user can turn on "
+        "Preferences > System > Allow Online Access"
+    )

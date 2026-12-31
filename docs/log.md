@@ -125,3 +125,7 @@ All six models passed their own gates and exported a GLB and a .blend. Same prom
 - `scripts/check_place.py` runs synthetic captures through the whole chain: RoomPlan 6 s, LiDAR depth 18 s, mesh scan, all walls within 5 cm. The packages the iPhone app makes in the simulator solve too.
 - LiDAR scans are tagged `measured`, as the plan asked. When no depth data confirms the scan, the reason says the error is Apple's typical one and not checked.
 - Every scan so far is synthetic. Nothing real has been through it.
+
+## 2026-12-30 - 0.3.1: first real room
+- A real iPhone LiDAR capture was solved. RoomPlan's floor outline stops at the walls, so in an open-plan room the floor and ceiling missed the part without walls. They now cover the whole scanned floor.
+- Asset and 3D generation calls respect Blender's Allow Online Access setting. A worker on the same computer still works offline. The background Blender runs in online mode, because factory settings are offline.

@@ -22,9 +22,11 @@ You need Blender 4.2 or newer and Python 3.11 or newer.
 
 That is enough for headless work: `chisel-mcp` starts its own Blender in the background. If it cannot find Blender, set `CHISEL_BLENDER_EXE` to the program's path.
 
+Chisel goes online only for asset libraries or 3D generation that you turn on. In your own Blender window it also needs Preferences > System > Allow Online Access.
+
 To work live in your own Blender window, also install the add-on:
 
-1. In Blender, open Edit > Preferences > Get Extensions, open the menu at the top right, and choose Install from Disk. Pick `chisel-0.3.0.zip` from the [releases page](https://github.com/datbird/chisel/releases).
+1. In Blender, open Edit > Preferences > Get Extensions, open the menu at the top right, and choose Install from Disk. Pick `chisel-0.3.1.zip` from the [releases page](https://github.com/datbird/chisel/releases).
 2. In the 3D view press N, open the Chisel tab, and click Start Bridge.
 
 Optional: copy `integrations/claude/chisel` to `~/.claude/skills/` for Claude Code, or add `integrations/agy/chisel.md` to your Antigravity rules.

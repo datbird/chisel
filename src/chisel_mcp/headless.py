@@ -96,6 +96,8 @@ class HeadlessSession:
             blender_exe,
             "--background",
             "--factory-startup",
+            # Factory settings are offline. Only the asset providers the user enabled go online.
+            "--online-mode",
             "--python",
             str(host_script),
             "--",

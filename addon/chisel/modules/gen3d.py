@@ -11,6 +11,7 @@ from typing import Any
 
 import bpy
 
+from ..compat import require_online
 from ..lang.runtime import BatchContext, Shape
 from . import assets, require_flag
 
@@ -28,6 +29,7 @@ def _http_json(
     payload: dict[str, Any] | None = None,
     timeout: float = _HTTP_TIMEOUT,
 ) -> dict[str, Any]:
+    require_online(url)
     body: bytes | None = None
     headers = {"User-Agent": "Chisel-Blender/2.0", "Accept": "application/json"}
     if payload is not None:

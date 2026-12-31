@@ -52,7 +52,7 @@ def test_phase1_efficiency_and_perception(tmp: Path) -> None:
 
     # Ping reports profile and toggles
     p = eng.ping()
-    _assert(p["profile"] == "lean" and p["version"] == "0.3.0", f"bad ping: {p}")
+    _assert(p["profile"] == "lean" and p["version"] == "0.3.1", f"bad ping: {p}")
 
     # Scratch variable _cutter does not survive into scene; boolean with pre-applied materials must not crash depsgraph
     res = eng.eval(
@@ -337,6 +337,24 @@ def test_phase7_assets_gen3d_and_memory(tmp: Path) -> None:
     _assert(any("mug_recipe" in n for n in r_m["notes"]), f"missing memo note: {r_m['notes']}")
 
 
+def test_online_access_setting(tmp: Path) -> None:
+    from chisel.modules import assets, gen3d
+
+    _assert(not bpy.app.online_access, "this test needs Blender's factory settings, which are offline")
+    for call in (lambda: assets._http_get_json("https://example.invalid/x"),
+                 lambda: gen3d._http_json("https://example.invalid/x")):
+        try:
+            call()
+        except PermissionError as exc:
+            _assert("Allow Online Access" in str(exc), f"unhelpful message: {exc}")
+        else:
+            raise AssertionError("went online while Blender is set to offline")
+    try:
+        gen3d._http_json("http://127.0.0.1:9/x", timeout=1)     # nothing listens there
+    except RuntimeError as exc:
+        _assert("worker request failed" in str(exc), f"a local worker must still be tried: {exc}")
+
+
 def test_bvh_overlap_and_api_ergonomics(tmp: Path) -> None:
     _clear_scene()
     eng = Engine(tmp / "ergo", config=ChiselConfig.for_profile("full", approval_gate="off"))
@@ -552,6 +570,7 @@ def main() -> int:
             test_phase5_nodes_pbr_and_render,
             test_phase6_rig_and_anim,
             test_phase7_assets_gen3d_and_memory,
+            test_online_access_setting,
             test_bvh_overlap_and_api_ergonomics,
             test_clay_silhouette_brushes_and_quality_factory,
         ):

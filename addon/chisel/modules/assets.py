@@ -16,7 +16,7 @@ import bmesh
 import bpy
 from mathutils import Matrix, Vector
 
-from ..compat import preserve_user_state, view3d_override
+from ..compat import preserve_user_state, require_online, view3d_override
 from ..lang.runtime import BatchContext, _mesh_bbox_world, bake_world_transform
 from ..transport import state_dir
 from . import require_flag
@@ -40,6 +40,7 @@ def _validate_provider(ctx: BatchContext, provider: str) -> str:
 
 
 def _http_get_json(url: str, timeout: float = _HTTP_TIMEOUT) -> Any:
+    require_online(url)
     req = urllib.request.Request(
         url,
         headers={
@@ -449,6 +450,7 @@ def _download_https_asset(ctx: BatchContext, url: str, provider: str) -> Path:
     if dest.parent != cache_root:
         raise ValueError("unsafe download filename")
 
+    require_online(url)
     req = urllib.request.Request(url, headers={"User-Agent": "Chisel-Blender/2.0"})
     try:
         with urllib.request.urlopen(req, timeout=30.0) as resp:

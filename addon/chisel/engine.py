@@ -43,7 +43,7 @@ from .vision import (
     stitch_contact_sheet,
 )
 
-VERSION = "0.3.0"
+VERSION = "0.3.1"
 _VALID_VIEWS = ("iso", "front", "top", "right", "back", "left", "camera")
 _VALID_CAPTURE_MODES = ("single", "sheet4", "sheet6", "frames", "compare")
 
